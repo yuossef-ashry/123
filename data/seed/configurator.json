@@ -1,0 +1,139 @@
+{
+  "models": [
+    {
+      "modelId": "rr-phantom",
+      "variantId": "rr-phantom-phantom",
+      "stage": {
+        "kind": "render",
+        "aspect": 3.0107,
+        "credit": {
+          "source": "Rolls-Royce Motor Cars PressClub",
+          "page": "https://www.press.rolls-roycemotorcars.com/",
+          "licence": "Press and editorial use only",
+          "licenceUrl": "https://www.rolls-roycemotorcars.com/en_GB/legal-notice.html"
+        }
+      },
+      "renders": {
+        "colour:diamond-black": "/images/paints/phantom-diamond-black.png",
+        "colour:english-white": "/images/paints/phantom-english-white.png",
+        "colour:salamanca-blue": "/images/paints/phantom-salamanca-blue.png"
+      },
+      "note": {
+        "en": "In this demo configurator, English White and Seashell leather cannot be selected together. The rule is invented to show how the configurator enforces compatibility; Rolls-Royce does not publish it.",
+        "ar": "في هذا المخصّص التجريبي، لا يمكن الجمع بين طلاء أبيض إنجليش وجلد سيشيل. هذه قاعدة توضيحية وضعها المشروع لعرض آلية التوافق، ولم تنشرها رولز رويس."
+      }
+    },
+    {
+      "modelId": "bmw-3-series",
+      "variantId": "bmw-3-series-318i",
+      "stage": {
+        "kind": "photo",
+        "photo": "/images/models/3-series-stage.jpg",
+        "aspect": 1.5,
+        "credit": {
+          "source": "BMW Group PressClub",
+          "page": "https://www.press.bmwgroup.com/global/photo/detail/P90657634",
+          "licence": "BMW Group PressClub Legal Notice",
+          "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+        }
+      },
+      "renders": {},
+      "defaultPaint": "colour:portimao-blue",
+      "note": {
+        "en": "M Sport is only built with the 19-inch M light alloy wheels. Choosing M Sport locks the Comfort package out.",
+        "ar": "حزمة M Sport تُبنى فقط مع جنوط M الرياضية 19 بوصة. اختيار M Sport يلغي باقة الراحة."
+      },
+      "defaultSelection": [
+        "colour:portimao-blue",
+        "wheels:19-inch-m-light-alloy",
+        "interior:black-leather"
+      ]
+    },
+    {
+      "modelId": "mini-cooper-3-door",
+      "variantId": "mini-cooper-3-door-cooper-c",
+      "stage": {
+        "kind": "photo",
+        "photo": "/images/models/cooper-3-door.jpg",
+        "aspect": 1.4993,
+        "credit": {
+          "source": "BMW Group PressClub",
+          "page": "https://www.press.bmwgroup.com/global/",
+          "licence": "BMW Group PressClub Legal Notice",
+          "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/"
+        }
+      },
+      "renders": {},
+      "defaultPaint": "colour:british-racing-green",
+      "note": {
+        "en": "Sport is only built with the 18-inch alloy wheels. Choosing Sport locks the Comfort package out.",
+        "ar": "حزمة Sport تُبنى فقط مع جنوط 18 بوصة. اختيار Sport يلغي باقة الراحة."
+      },
+      "defaultSelection": [
+        "colour:british-racing-green",
+        "wheels:18-inch-alloy",
+        "interior:cloth-trim"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "rr-light-finishes",
+      "type": "excludes",
+      "a": "colour:english-white",
+      "b": "interior:seashell-leather",
+      "reason": {
+        "en": "In this demo configurator, English White and Seashell leather cannot be selected together. The rule is invented to show how the configurator enforces compatibility; Rolls-Royce does not publish it.",
+        "ar": "في هذا المخصّص التجريبي، لا يمكن الجمع بين طلاء أبيض إنجليش وجلد سيشيل. هذه قاعدة توضيحية وضعها المشروع لعرض آلية التوافق، ولم تنشرها رولز رويس."
+      }
+    },
+    {
+      "id": "bmw-packages",
+      "type": "excludes",
+      "a": "package:m-sport-package",
+      "b": "package:comfort-package",
+      "reason": {
+        "en": "The M Sport and Comfort packages are mutually exclusive in this demo.",
+        "ar": "لا يمكن الجمع بين حزمتي M Sport والراحة في هذا العرض التجريبي."
+      }
+    },
+    {
+      "id": "bmw-m-sport-wheels",
+      "type": "requires",
+      "a": "package:m-sport-package",
+      "b": "wheels:19-inch-m-light-alloy",
+      "reason": {
+        "en": "In this demo configurator, the M Sport package adds the 19-inch M light alloy wheels.",
+        "ar": "حزمة M Sport تُبنى فقط مع جنوط M الرياضية 19 بوصة."
+      },
+      "added": {
+        "en": "Added with the M Sport package.",
+        "ar": "أُضيفت مع حزمة M Sport."
+      }
+    },
+    {
+      "id": "mini-sport-wheels",
+      "type": "requires",
+      "a": "package:sport-package",
+      "b": "wheels:18-inch-alloy",
+      "reason": {
+        "en": "The Sport package is only built with the 18-inch alloy wheels.",
+        "ar": "حزمة Sport تُبنى فقط مع جنوط 18 بوصة."
+      },
+      "added": {
+        "en": "Added with the Sport package.",
+        "ar": "أُضيفت مع حزمة Sport."
+      }
+    },
+    {
+      "id": "mini-packages",
+      "type": "excludes",
+      "a": "package:sport-package",
+      "b": "package:comfort-package",
+      "reason": {
+        "en": "MINI does not offer the Sport and Comfort packages together.",
+        "ar": "لا تقدّم MINI حزمتي Sport وComfort معاً."
+      }
+    }
+  ]
+}

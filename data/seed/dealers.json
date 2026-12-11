@@ -1,0 +1,56 @@
+[
+  {
+    "id": "dealer-cairo",
+    "name": {
+      "en": "Pharos Motors Cairo (fictional)",
+      "ar": "فاروس موتورز القاهرة (افتراضي)"
+    },
+    "city": {
+      "en": "Cairo",
+      "ar": "القاهرة"
+    },
+    "address": {
+      "en": "Fictional address, New Cairo",
+      "ar": "عنوان افتراضي، القاهرة الجديدة"
+    },
+    "phone": "+20 000 000 0001",
+    "lat": 30.0074,
+    "lng": 31.4913
+  },
+  {
+    "id": "dealer-alexandria",
+    "name": {
+      "en": "Pharos Motors Alexandria (fictional)",
+      "ar": "فاروس موتورز الإسكندرية (افتراضي)"
+    },
+    "city": {
+      "en": "Alexandria",
+      "ar": "الإسكندرية"
+    },
+    "address": {
+      "en": "Fictional address, Smouha",
+      "ar": "عنوان افتراضي، سموحة"
+    },
+    "phone": "+20 000 000 0002",
+    "lat": 31.2156,
+    "lng": 29.9553
+  },
+  {
+    "id": "dealer-north-coast",
+    "name": {
+      "en": "Pharos Motors North Coast (fictional)",
+      "ar": "فاروس موتورز الساحل الشمالي (افتراضي)"
+    },
+    "city": {
+      "en": "North Coast",
+      "ar": "الساحل الشمالي"
+    },
+    "address": {
+      "en": "Fictional address, Sidi Abdel Rahman",
+      "ar": "عنوان افتراضي، سيدي عبد الرحمن"
+    },
+    "phone": "+20 000 000 0003",
+    "lat": 30.8354,
+    "lng": 28.8697
+  }
+]

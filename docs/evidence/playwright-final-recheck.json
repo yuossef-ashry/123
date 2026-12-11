@@ -1,0 +1,373 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--grep",
+      "home-en-320|light theme|configurator-ar-320|responsive /(en|ar)/newsletter|populated ar"
+    ],
+    "configFile": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\playwright.config.ts",
+    "rootDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "",
+        "testDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests",
+        "snapshotDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3437",
+          "channel": "chrome",
+          "launchOptions": {
+            "ignoreDefaultArgs": [
+              "--hide-scrollbars"
+            ]
+          },
+          "reducedMotion": "reduce",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "remediation.spec.ts",
+      "file": "remediation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "narrow screenshot and accessibility home-en-320",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8173,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:16.432Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-4c697578b3d96eae29a3",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "narrow screenshot and accessibility configurator-ar-320",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8527,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:16.488Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-f9f4526f69d60fdaa77e",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "light theme has no axe violations on the English and Arabic homepage",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 12520,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:16.534Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-en-light",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    },
+                    {
+                      "name": "axe-ar-light",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-9079a869220e3cb70ca0",
+          "file": "remediation.spec.ts",
+          "line": 143,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.ts",
+      "file": "responsive.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "responsive /en/newsletter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5558,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:16.401Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-newsletter\\attachments\\layout-c7ce9cd53b981a6b6648158e250816e53d504240.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-b97f218b7e528fab4026",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/newsletter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3477,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:24.547Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-newsletter\\attachments\\layout-eb580d939b1b8357ee84c2e57fcaa12213697b54.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-cee2e91413eadb1601af",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "populated ar configurations, saved builds, grid, comparison and test drive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9129,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:12:27.206Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "populated-layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-populated-ar-co-b1258-d-comparison-and-test-drive\\attachments\\populated-layout-660e6365363a47d6cadf83779142cbdd7fe738a4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-daa195ed093e1d1454aa",
+          "file": "responsive.spec.ts",
+          "line": 96,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-06T21:12:14.155Z",
+    "duration": 23071.664,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

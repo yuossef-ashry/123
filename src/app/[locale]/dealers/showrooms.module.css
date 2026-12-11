@@ -1,0 +1,119 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: start;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+.row {
+  padding-block: 22px;
+  border-bottom: 1px solid var(--border);
+  border-inline-start: 2px solid transparent;
+  padding-inline-start: 16px;
+  margin-inline-start: -18px;
+}
+.row[data-on="true"] {
+  border-inline-start-color: var(--accent-text);
+}
+.rowHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.name {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 22px;
+}
+:global([dir="rtl"]) .name {
+  font-family: var(--font-arabic);
+}
+.badge {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.86);
+}
+.mapLink,
+.textLink {
+  font-size: 13px;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  padding-bottom: 2px;
+}
+.facts {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+.facts > div {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  font-size: 14.5px;
+}
+.facts dt {
+  color: var(--muted);
+}
+.rowActions {
+  margin-top: 18px;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.hoursTitle {
+  margin-top: 36px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.hours {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+.hours th,
+.hours td {
+  text-align: start;
+  font-weight: 400;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.hours td {
+  text-align: end;
+}
+.note {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.mapCol {
+  position: sticky;
+  top: 96px;
+}
+.map {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  filter: grayscale(1) invert(0.92) contrast(0.9);
+}
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  .mapCol {
+    position: static;
+    order: -1;
+  }
+  .map {
+    aspect-ratio: 4 / 3;
+  }
+}

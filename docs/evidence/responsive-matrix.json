@@ -1,0 +1,9279 @@
+{
+  "overview": {
+    "buildId": "YYkjHa_ffqZJuX4UtOXmX",
+    "routes": 94,
+    "routeMeasurements": 1316,
+    "populatedMeasurements": 140,
+    "maxDocumentOverflow": 0,
+    "maxHeaderOverflow": 0,
+    "loggedBrowserIssues": 0
+  },
+  "routes": [
+    {
+      "locale": "ar",
+      "path": "",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/account",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/brands",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/brands/bmw",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/brands/mini",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/brands/rolls-royce",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/bmw/3-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/bmw/5-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/bmw/i4",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/bmw/m3",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/bmw/x5",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/mini/aceman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/mini/cooper-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/mini/cooper-convertible",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/mini/countryman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/mini/john-cooper-works-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/rolls-royce/black-badge-cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/rolls-royce/cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/rolls-royce/ghost",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/rolls-royce/phantom",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cars/rolls-royce/spectre",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/cart",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/checkout",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/compare",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/bmw/3-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/bmw/5-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/bmw/i4",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/bmw/m3",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/bmw/x5",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/mini/aceman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/mini/cooper-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/mini/cooper-convertible",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/mini/countryman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/mini/john-cooper-works-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/rolls-royce/black-badge-cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/rolls-royce/cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/rolls-royce/ghost",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/rolls-royce/phantom",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/configure/rolls-royce/spectre",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/dealers",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/finance",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/legal",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/missing-showroom-page",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/newsletter",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/test-drive",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "ar",
+      "path": "/wishlist",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/account",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/brands",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/brands/bmw",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/brands/mini",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/brands/rolls-royce",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/bmw/3-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/bmw/5-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/bmw/i4",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/bmw/m3",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/bmw/x5",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/mini/aceman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/mini/cooper-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/mini/cooper-convertible",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/mini/countryman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/mini/john-cooper-works-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/rolls-royce/black-badge-cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/rolls-royce/cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/rolls-royce/ghost",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/rolls-royce/phantom",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cars/rolls-royce/spectre",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/cart",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/checkout",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/compare",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/bmw/3-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/bmw/5-series",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/bmw/i4",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/bmw/m3",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/bmw/x5",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/mini/aceman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/mini/cooper-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/mini/cooper-convertible",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/mini/countryman",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/mini/john-cooper-works-3-door",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/rolls-royce/black-badge-cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/rolls-royce/cullinan",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/rolls-royce/ghost",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/rolls-royce/phantom",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/configure/rolls-royce/spectre",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/dealers",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/finance",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/legal",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/missing-showroom-page",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/newsletter",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/test-drive",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "path": "/wishlist",
+      "measurements": [
+        {
+          "width": 320,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 360,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 375,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 390,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 414,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 480,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 640,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 768,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 820,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1024,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1280,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1286,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1440,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        },
+        {
+          "width": 1920,
+          "excess": 0,
+          "header": 0,
+          "outside": []
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "populated": [
+    {
+      "locale": "ar",
+      "measurements": [
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1920,
+          "excess": 0
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "measurements": [
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/configure/bmw/3-series?variant=bmw-3-series-318i&paint=black-sapphire&wheels=19-inch-m-light-alloy&interior=cognac-leather&packages=comfort-package&accessories=acc-floor-mats",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/wishlist",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/cars?view=grid&sort=price-desc",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+          "width": 1920,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 320,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 360,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 375,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 390,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 414,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 480,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 640,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 768,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 820,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1024,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1280,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1286,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1440,
+          "excess": 0
+        },
+        {
+          "path": "/test-drive?model=bmw-x5&showroom=dealer-alexandria",
+          "width": 1920,
+          "excess": 0
+        }
+      ]
+    }
+  ]
+}

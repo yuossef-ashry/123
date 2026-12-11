@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "bmw-3-series-m340i-xdrive--alpine-white",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--black-sapphire",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--mineral-grey",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--portimao-blue",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--wheels-18",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--wheels-19-m",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--interior-black",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--interior-cognac",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--pkg-m-sport",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-m340i-xdrive--pkg-comfort",
+    "variantId": "bmw-3-series-m340i-xdrive",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--alpine-white",
+    "variantId": "bmw-3-series-318i",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--black-sapphire",
+    "variantId": "bmw-3-series-318i",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--mineral-grey",
+    "variantId": "bmw-3-series-318i",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--portimao-blue",
+    "variantId": "bmw-3-series-318i",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--wheels-18",
+    "variantId": "bmw-3-series-318i",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--wheels-19-m",
+    "variantId": "bmw-3-series-318i",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--interior-black",
+    "variantId": "bmw-3-series-318i",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--interior-cognac",
+    "variantId": "bmw-3-series-318i",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--pkg-m-sport",
+    "variantId": "bmw-3-series-318i",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-3-series-318i--pkg-comfort",
+    "variantId": "bmw-3-series-318i",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--alpine-white",
+    "variantId": "bmw-5-series-530i",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--black-sapphire",
+    "variantId": "bmw-5-series-530i",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--mineral-grey",
+    "variantId": "bmw-5-series-530i",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--portimao-blue",
+    "variantId": "bmw-5-series-530i",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--wheels-18",
+    "variantId": "bmw-5-series-530i",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--wheels-19-m",
+    "variantId": "bmw-5-series-530i",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--interior-black",
+    "variantId": "bmw-5-series-530i",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--interior-cognac",
+    "variantId": "bmw-5-series-530i",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--pkg-m-sport",
+    "variantId": "bmw-5-series-530i",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-530i--pkg-comfort",
+    "variantId": "bmw-5-series-530i",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--alpine-white",
+    "variantId": "bmw-5-series-520i",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--black-sapphire",
+    "variantId": "bmw-5-series-520i",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--mineral-grey",
+    "variantId": "bmw-5-series-520i",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--portimao-blue",
+    "variantId": "bmw-5-series-520i",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--wheels-18",
+    "variantId": "bmw-5-series-520i",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--wheels-19-m",
+    "variantId": "bmw-5-series-520i",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--interior-black",
+    "variantId": "bmw-5-series-520i",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--interior-cognac",
+    "variantId": "bmw-5-series-520i",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--pkg-m-sport",
+    "variantId": "bmw-5-series-520i",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-5-series-520i--pkg-comfort",
+    "variantId": "bmw-5-series-520i",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--alpine-white",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--black-sapphire",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--mineral-grey",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--portimao-blue",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--wheels-18",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--wheels-19-m",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--interior-black",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--interior-cognac",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--pkg-m-sport",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-x5-xdrive40i--pkg-comfort",
+    "variantId": "bmw-x5-xdrive40i",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--alpine-white",
+    "variantId": "bmw-i4-edrive35",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--black-sapphire",
+    "variantId": "bmw-i4-edrive35",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--mineral-grey",
+    "variantId": "bmw-i4-edrive35",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--portimao-blue",
+    "variantId": "bmw-i4-edrive35",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--wheels-18",
+    "variantId": "bmw-i4-edrive35",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--wheels-19-m",
+    "variantId": "bmw-i4-edrive35",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--interior-black",
+    "variantId": "bmw-i4-edrive35",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--interior-cognac",
+    "variantId": "bmw-i4-edrive35",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--pkg-m-sport",
+    "variantId": "bmw-i4-edrive35",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-edrive35--pkg-comfort",
+    "variantId": "bmw-i4-edrive35",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--alpine-white",
+    "variantId": "bmw-i4-m50",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--black-sapphire",
+    "variantId": "bmw-i4-m50",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--mineral-grey",
+    "variantId": "bmw-i4-m50",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--portimao-blue",
+    "variantId": "bmw-i4-m50",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--wheels-18",
+    "variantId": "bmw-i4-m50",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--wheels-19-m",
+    "variantId": "bmw-i4-m50",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--interior-black",
+    "variantId": "bmw-i4-m50",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--interior-cognac",
+    "variantId": "bmw-i4-m50",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--pkg-m-sport",
+    "variantId": "bmw-i4-m50",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-i4-m50--pkg-comfort",
+    "variantId": "bmw-i4-m50",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--alpine-white",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--black-sapphire",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--mineral-grey",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--portimao-blue",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--wheels-18",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--wheels-19-m",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--interior-black",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--interior-cognac",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--pkg-m-sport",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition-m-xdrive--pkg-comfort",
+    "variantId": "bmw-m3-competition-m-xdrive",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--alpine-white",
+    "variantId": "bmw-m3-competition",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--black-sapphire",
+    "variantId": "bmw-m3-competition",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--mineral-grey",
+    "variantId": "bmw-m3-competition",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--portimao-blue",
+    "variantId": "bmw-m3-competition",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--wheels-18",
+    "variantId": "bmw-m3-competition",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--wheels-19-m",
+    "variantId": "bmw-m3-competition",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--interior-black",
+    "variantId": "bmw-m3-competition",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--interior-cognac",
+    "variantId": "bmw-m3-competition",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--pkg-m-sport",
+    "variantId": "bmw-m3-competition",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-competition--pkg-comfort",
+    "variantId": "bmw-m3-competition",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--alpine-white",
+    "variantId": "bmw-m3-manual",
+    "type": "colour",
+    "name": {
+      "en": "Alpine White",
+      "ar": "أبيض ألبين"
+    },
+    "priceEgp": 0,
+    "swatch": "#f4f4f2",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--black-sapphire",
+    "variantId": "bmw-m3-manual",
+    "type": "colour",
+    "name": {
+      "en": "Black Sapphire",
+      "ar": "أسود سافاير"
+    },
+    "priceEgp": 45000,
+    "swatch": "#0e1014",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--mineral-grey",
+    "variantId": "bmw-m3-manual",
+    "type": "colour",
+    "name": {
+      "en": "Mineral Grey",
+      "ar": "رمادي معدني"
+    },
+    "priceEgp": 45000,
+    "swatch": "#6b6f75",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--portimao-blue",
+    "variantId": "bmw-m3-manual",
+    "type": "colour",
+    "name": {
+      "en": "Portimao Blue",
+      "ar": "أزرق بورتيماو"
+    },
+    "priceEgp": 60000,
+    "swatch": "#1f4e9e",
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--wheels-18",
+    "variantId": "bmw-m3-manual",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch light alloy",
+      "ar": "جنوط ألمنيوم 18 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--wheels-19-m",
+    "variantId": "bmw-m3-manual",
+    "type": "wheels",
+    "name": {
+      "en": "19-inch M light alloy",
+      "ar": "جنوط M ألمنيوم 19 بوصة"
+    },
+    "priceEgp": 70000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--interior-black",
+    "variantId": "bmw-m3-manual",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--interior-cognac",
+    "variantId": "bmw-m3-manual",
+    "type": "interior",
+    "name": {
+      "en": "Cognac leather",
+      "ar": "جلد كونياك"
+    },
+    "priceEgp": 55000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--pkg-m-sport",
+    "variantId": "bmw-m3-manual",
+    "type": "package",
+    "name": {
+      "en": "M Sport package",
+      "ar": "باقة M Sport"
+    },
+    "priceEgp": 120000,
+    "source": "demo"
+  },
+  {
+    "id": "bmw-m3-manual--pkg-comfort",
+    "variantId": "bmw-m3-manual",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 80000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--chili-red",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--pepper-white",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--racing-green",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--moonwalk-grey",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--wheels-17",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--wheels-18",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--interior-cloth",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--interior-lounge",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--pkg-sport",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-c--pkg-comfort",
+    "variantId": "mini-cooper-3-door-cooper-c",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--chili-red",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--pepper-white",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--racing-green",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--moonwalk-grey",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--wheels-17",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--wheels-18",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--interior-cloth",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--interior-lounge",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--pkg-sport",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-3-door-cooper-s--pkg-comfort",
+    "variantId": "mini-cooper-3-door-cooper-s",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--chili-red",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--pepper-white",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--racing-green",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--moonwalk-grey",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--wheels-17",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--wheels-18",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--interior-cloth",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--interior-lounge",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--pkg-sport",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-jcw-3-door-jcw--pkg-comfort",
+    "variantId": "mini-jcw-3-door-jcw",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--chili-red",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--chili-red",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--pepper-white",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--pepper-white",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--racing-green",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--racing-green",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--moonwalk-grey",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--moonwalk-grey",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--wheels-17",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--wheels-17",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--wheels-18",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--wheels-18",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--interior-cloth",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--interior-cloth",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--interior-lounge",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--interior-lounge",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--pkg-sport",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--pkg-sport",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-c--pkg-comfort",
+    "variantId": "mini-cooper-convertible-c",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-cooper-convertible-s--pkg-comfort",
+    "variantId": "mini-cooper-convertible-s",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--chili-red",
+    "variantId": "mini-aceman-e",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--pepper-white",
+    "variantId": "mini-aceman-e",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--racing-green",
+    "variantId": "mini-aceman-e",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--moonwalk-grey",
+    "variantId": "mini-aceman-e",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--wheels-17",
+    "variantId": "mini-aceman-e",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--wheels-18",
+    "variantId": "mini-aceman-e",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--interior-cloth",
+    "variantId": "mini-aceman-e",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--interior-lounge",
+    "variantId": "mini-aceman-e",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--pkg-sport",
+    "variantId": "mini-aceman-e",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-e--pkg-comfort",
+    "variantId": "mini-aceman-e",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--chili-red",
+    "variantId": "mini-aceman-se",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--pepper-white",
+    "variantId": "mini-aceman-se",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--racing-green",
+    "variantId": "mini-aceman-se",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--moonwalk-grey",
+    "variantId": "mini-aceman-se",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--wheels-17",
+    "variantId": "mini-aceman-se",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--wheels-18",
+    "variantId": "mini-aceman-se",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--interior-cloth",
+    "variantId": "mini-aceman-se",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--interior-lounge",
+    "variantId": "mini-aceman-se",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--pkg-sport",
+    "variantId": "mini-aceman-se",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-aceman-se--pkg-comfort",
+    "variantId": "mini-aceman-se",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--chili-red",
+    "variantId": "mini-countryman-c",
+    "type": "colour",
+    "name": {
+      "en": "Chili Red",
+      "ar": "أحمر تشيلي"
+    },
+    "priceEgp": 0,
+    "swatch": "#b3202a",
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--pepper-white",
+    "variantId": "mini-countryman-c",
+    "type": "colour",
+    "name": {
+      "en": "Pepper White",
+      "ar": "أبيض بيبر"
+    },
+    "priceEgp": 0,
+    "swatch": "#f2f2ee",
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--racing-green",
+    "variantId": "mini-countryman-c",
+    "type": "colour",
+    "name": {
+      "en": "British Racing Green",
+      "ar": "أخضر السباق البريطاني"
+    },
+    "priceEgp": 30000,
+    "swatch": "#0f3d2e",
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--moonwalk-grey",
+    "variantId": "mini-countryman-c",
+    "type": "colour",
+    "name": {
+      "en": "Moonwalk Grey",
+      "ar": "رمادي مون ووك"
+    },
+    "priceEgp": 30000,
+    "swatch": "#8a8f96",
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--wheels-17",
+    "variantId": "mini-countryman-c",
+    "type": "wheels",
+    "name": {
+      "en": "17-inch alloy",
+      "ar": "جنوط 17 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--wheels-18",
+    "variantId": "mini-countryman-c",
+    "type": "wheels",
+    "name": {
+      "en": "18-inch alloy",
+      "ar": "جنوط 18 بوصة"
+    },
+    "priceEgp": 40000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--interior-cloth",
+    "variantId": "mini-countryman-c",
+    "type": "interior",
+    "name": {
+      "en": "Cloth trim",
+      "ar": "تنجيد قماش"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--interior-lounge",
+    "variantId": "mini-countryman-c",
+    "type": "interior",
+    "name": {
+      "en": "Leather lounge",
+      "ar": "جلد لاونج"
+    },
+    "priceEgp": 35000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--pkg-sport",
+    "variantId": "mini-countryman-c",
+    "type": "package",
+    "name": {
+      "en": "Sport package",
+      "ar": "باقة سبورت"
+    },
+    "priceEgp": 60000,
+    "source": "demo"
+  },
+  {
+    "id": "mini-countryman-c--pkg-comfort",
+    "variantId": "mini-countryman-c",
+    "type": "package",
+    "name": {
+      "en": "Comfort package",
+      "ar": "باقة الراحة"
+    },
+    "priceEgp": 45000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--diamond-black",
+    "variantId": "rr-phantom-phantom",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--english-white",
+    "variantId": "rr-phantom-phantom",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--salamanca-blue",
+    "variantId": "rr-phantom-phantom",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--tempest-grey",
+    "variantId": "rr-phantom-phantom",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--wheels-21",
+    "variantId": "rr-phantom-phantom",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--wheels-22",
+    "variantId": "rr-phantom-phantom",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--interior-seashell",
+    "variantId": "rr-phantom-phantom",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--interior-black",
+    "variantId": "rr-phantom-phantom",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--pkg-starlight",
+    "variantId": "rr-phantom-phantom",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-phantom--pkg-audio",
+    "variantId": "rr-phantom-phantom",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--diamond-black",
+    "variantId": "rr-phantom-extended",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--english-white",
+    "variantId": "rr-phantom-extended",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--salamanca-blue",
+    "variantId": "rr-phantom-extended",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--tempest-grey",
+    "variantId": "rr-phantom-extended",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--wheels-21",
+    "variantId": "rr-phantom-extended",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--wheels-22",
+    "variantId": "rr-phantom-extended",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--interior-seashell",
+    "variantId": "rr-phantom-extended",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--interior-black",
+    "variantId": "rr-phantom-extended",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--pkg-starlight",
+    "variantId": "rr-phantom-extended",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-phantom-extended--pkg-audio",
+    "variantId": "rr-phantom-extended",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--diamond-black",
+    "variantId": "rr-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--english-white",
+    "variantId": "rr-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--salamanca-blue",
+    "variantId": "rr-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--tempest-grey",
+    "variantId": "rr-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--wheels-21",
+    "variantId": "rr-cullinan-v12",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--wheels-22",
+    "variantId": "rr-cullinan-v12",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--interior-seashell",
+    "variantId": "rr-cullinan-v12",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--interior-black",
+    "variantId": "rr-cullinan-v12",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--pkg-starlight",
+    "variantId": "rr-cullinan-v12",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-cullinan-v12--pkg-audio",
+    "variantId": "rr-cullinan-v12",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--diamond-black",
+    "variantId": "rr-spectre-spectre",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--english-white",
+    "variantId": "rr-spectre-spectre",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--salamanca-blue",
+    "variantId": "rr-spectre-spectre",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--tempest-grey",
+    "variantId": "rr-spectre-spectre",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--wheels-21",
+    "variantId": "rr-spectre-spectre",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--wheels-22",
+    "variantId": "rr-spectre-spectre",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--interior-seashell",
+    "variantId": "rr-spectre-spectre",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--interior-black",
+    "variantId": "rr-spectre-spectre",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--pkg-starlight",
+    "variantId": "rr-spectre-spectre",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-spectre-spectre--pkg-audio",
+    "variantId": "rr-spectre-spectre",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--diamond-black",
+    "variantId": "rr-ghost-v12",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--english-white",
+    "variantId": "rr-ghost-v12",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--salamanca-blue",
+    "variantId": "rr-ghost-v12",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--tempest-grey",
+    "variantId": "rr-ghost-v12",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--wheels-21",
+    "variantId": "rr-ghost-v12",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--wheels-22",
+    "variantId": "rr-ghost-v12",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--interior-seashell",
+    "variantId": "rr-ghost-v12",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--interior-black",
+    "variantId": "rr-ghost-v12",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--pkg-starlight",
+    "variantId": "rr-ghost-v12",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-ghost-v12--pkg-audio",
+    "variantId": "rr-ghost-v12",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--diamond-black",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Diamond Black",
+      "ar": "أسود الماس"
+    },
+    "priceEgp": 0,
+    "swatch": "#0b0b0d",
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--english-white",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "English White",
+      "ar": "أبيض إنجليش"
+    },
+    "priceEgp": 0,
+    "swatch": "#f3f1ea",
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--salamanca-blue",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Salamanca Blue",
+      "ar": "أزرق سالامانكا"
+    },
+    "priceEgp": 400000,
+    "swatch": "#1b2f55",
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--tempest-grey",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "colour",
+    "name": {
+      "en": "Tempest Grey",
+      "ar": "رمادي تيمبست"
+    },
+    "priceEgp": 400000,
+    "swatch": "#5b6168",
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--wheels-21",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "wheels",
+    "name": {
+      "en": "21-inch wheels",
+      "ar": "جنوط 21 بوصة"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--wheels-22",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "wheels",
+    "name": {
+      "en": "22-inch wheels",
+      "ar": "جنوط 22 بوصة"
+    },
+    "priceEgp": 500000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--interior-seashell",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "interior",
+    "name": {
+      "en": "Seashell leather",
+      "ar": "جلد سيشيل"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--interior-black",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "interior",
+    "name": {
+      "en": "Black leather",
+      "ar": "جلد أسود"
+    },
+    "priceEgp": 0,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--pkg-starlight",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "package",
+    "name": {
+      "en": "Starlight headliner",
+      "ar": "سقف النجوم"
+    },
+    "priceEgp": 900000,
+    "source": "demo"
+  },
+  {
+    "id": "rr-black-badge-cullinan-v12--pkg-audio",
+    "variantId": "rr-black-badge-cullinan-v12",
+    "type": "package",
+    "name": {
+      "en": "Bespoke audio",
+      "ar": "نظام صوت مخصص"
+    },
+    "priceEgp": 700000,
+    "source": "demo"
+  }
+]

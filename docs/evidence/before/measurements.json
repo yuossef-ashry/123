@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/ar/cars",
+    "file": "docs/evidence/before/cars-ar-320.png",
+    "client": 320,
+    "scroll": 320,
+    "width": 320
+  },
+  {
+    "path": "/en",
+    "file": "docs/evidence/before/home-en-320.png",
+    "client": 320,
+    "scroll": 320,
+    "width": 320
+  },
+  {
+    "path": "/en/finance",
+    "file": "docs/evidence/before/finance-en-320.png",
+    "client": 320,
+    "scroll": 320,
+    "width": 320
+  },
+  {
+    "path": "/ar/configure/mini/countryman",
+    "file": "docs/evidence/before/configurator-ar-320.png",
+    "client": 320,
+    "scroll": 320,
+    "width": 320
+  },
+  {
+    "path": "/en/compare?models=rr-cullinan,rr-ghost,rr-black-badge-cullinan",
+    "file": "docs/evidence/before/comparison-en-320.png",
+    "client": 320,
+    "scroll": 320,
+    "width": 320
+  }
+]

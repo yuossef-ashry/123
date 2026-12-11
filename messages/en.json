@@ -1,0 +1,960 @@
+{
+  "meta": {
+    "title": "Pharos Motors",
+    "description": "Pharos Motors, a concept BMW, MINI and Rolls-Royce showroom. Portfolio demo, not a real dealer.",
+    "cars": {
+      "title": "The range · Pharos Motors",
+      "description": "Fifteen models from BMW, MINI and Rolls-Royce with EGP prices, filters and a side-by-side comparison."
+    },
+    "dealers": {
+      "title": "Showrooms · Pharos Motors",
+      "description": "Explore three fictional showroom locations in Cairo, Alexandria and the North Coast, and try the test drive demo."
+    },
+    "finance": {
+      "title": "Finance · Pharos Motors",
+      "description": "A deposit and term calculator in EGP for every model. Arithmetic only, no rate quoted, no application."
+    },
+    "legal": {
+      "title": "Legal · Pharos Motors",
+      "description": "Privacy, terms and cookies for a concept project: no accounts, no trackers, no personal data stored."
+    },
+    "testDrive": {
+      "title": "Test drive · Pharos Motors",
+      "description": "Book a concept test drive in this browser: pick a model, a showroom and a day. Nothing is sent and nobody will call."
+    },
+    "compare": {
+      "title": "Compare · Pharos Motors",
+      "description": "Compare demo prices, power, drivetrain, acceleration, seats and luggage capacity for up to three models. Save or share your selection."
+    },
+    "brands": {
+      "title": "The houses · Pharos Motors",
+      "description": "BMW, MINI and Rolls-Royce in one concept showroom, five models each."
+    },
+    "account": {
+      "title": "Your account · Pharos Motors",
+      "description": "A local profile and your saved builds, stored in this browser only."
+    },
+    "collection": {
+      "title": "Your builds · Pharos Motors",
+      "description": "Reopen saved configurations and browse the cars you saved in this browser."
+    }
+  },
+  "home": {
+    "wordmark": "PHAROS MOTORS",
+    "tagline": "BMW, MINI and Rolls-Royce, one concept showroom.",
+    "disclaimer": "Pharos Motors is a concept project built for a portfolio. It is not affiliated with, endorsed by, or connected to BMW AG, BMW Group, MINI or Rolls-Royce Motor Cars. All prices, showrooms, configurations and orders are fictional. No payment is taken or requested."
+  },
+  "stub": {
+    "comingSoon": "This section is on its way."
+  },
+  "motionLab": {
+    "title": "Motion lab",
+    "intro": "Every GSAP pattern this site uses, on one page. Internal page: not part of the showroom.",
+    "revealTitle": "Scroll reveal",
+    "revealBody": "A block fades in and lifts once, when it enters the viewport. It does not replay on the way back up.",
+    "staggerTitle": "Stagger",
+    "staggerBody": "Cards arrive one after another instead of all at once. The order is the reading order.",
+    "parallaxTitle": "Parallax",
+    "parallaxBody": "A small shift tied to scroll position. It is transform only, so it does not cost a layout pass.",
+    "countTitle": "Counters",
+    "countBody": "Numbers count up the first time they are seen. The page already contains the real number before that runs.",
+    "reduceTitle": "Reduced motion",
+    "reduceBody": "If the device asks for reduced motion, everything appears instantly and nothing moves. Nothing here depends on an animation finishing.",
+    "remove": "This page is temporary. It is removed in step 12.",
+    "specs": {
+      "power": "Power",
+      "zeroTo100": "0-100 km/h",
+      "price": "From"
+    },
+    "demoNote": "Sample cards use the seeded demo data. Prices are fictional.",
+    "stats": {
+      "models": "Models",
+      "variants": "Variants",
+      "brands": "Brands"
+    }
+  },
+  "catalogue": {
+    "title": "The catalogue",
+    "intro": "Fifteen cars across three marques. Demo prices, no payment form anywhere.",
+    "count": "{count, plural, =0 {No cars} one {# car} other {# cars}} · {total} total",
+    "nav": {
+      "label": "Main",
+      "models": "Models",
+      "brands": "Brands",
+      "finance": "Finance",
+      "showrooms": "Showrooms"
+    },
+    "filter": {
+      "marque": "Marque",
+      "body": "Body",
+      "price": "Price",
+      "powertrain": "Power",
+      "button": "Filters",
+      "clear": "Clear all filters"
+    },
+    "sort": {
+      "label": "Sort",
+      "showroom": "Showroom order",
+      "priceAsc": "Price, low to high",
+      "priceDesc": "Price, high to low"
+    },
+    "search": {
+      "label": "Search",
+      "placeholder": "Search a model, series or trim"
+    },
+    "body": {
+      "suv": "SUV",
+      "saloon": "Saloon",
+      "hatch": "Hatch",
+      "coupe": "Coupé"
+    },
+    "band": {
+      "under3m": "Under EGP 3M",
+      "3to6m": "EGP 3–6M",
+      "6to10m": "EGP 6–10M",
+      "10mPlus": "EGP 10M+"
+    },
+    "powertrain": {
+      "petrol": "Petrol",
+      "electric": "Electric"
+    },
+    "card": {
+      "from": "From",
+      "view": "View the model",
+      "demo": "Demo price, not a quote",
+      "hp": "hp",
+      "zeroTo100": "0–100 in {value} s"
+    },
+    "empty": {
+      "title": "No cars match these filters.",
+      "body": "Remove a filter, or start again.",
+      "specific": "Nothing in {marque} sits under {price}.",
+      "search": "Nothing matches “{q}”."
+    },
+    "bodyDetail": {
+      "suv": "SUV",
+      "saloon": "Saloon",
+      "hatch": "Hatch",
+      "coupe": "Coupé",
+      "gran-coupe": "Gran Coupé",
+      "convertible": "Convertible",
+      "touring": "Touring",
+      "roadster": "Roadster"
+    },
+    "photo": {
+      "label": "Photography:",
+      "use": "press and editorial use only"
+    },
+    "range": {
+      "kicker": "The range · {models} models · {variants} variants",
+      "sideTitle": "One table, three bands",
+      "sideBody": "Browse models across BMW, MINI and Rolls-Royce. Prices are illustrative and each model page lists the available specifications.",
+      "photoAlt": "A BMW 3 Series, a MINI Cooper and a Rolls-Royce Ghost in a stone hall",
+      "all": "All",
+      "from": "From {price}",
+      "models": "{count, plural, one {# model} other {# models}}",
+      "variants": "{count, plural, one {# variant} other {# variants}}",
+      "capLeft": "The range · {count} models",
+      "capRight": "Three marques, one room",
+      "note": "Prices are demo figures, set in EGP on 5 December 2026 and converted at the rate shown, and subject to change. Nothing here is a quote.",
+      "titleA": "The",
+      "titleB": "range."
+    },
+    "toolbar": {
+      "search": "Search a brand, model or trim",
+      "searchLabel": "Search the range",
+      "sortLabel": "Order",
+      "sortShowroom": "Showroom order",
+      "sortPriceAsc": "Price, low to high",
+      "sortPriceDesc": "Price, high to low",
+      "reset": "Reset",
+      "viewRail": "Rows",
+      "viewGrid": "Grid",
+      "viewLabel": "Layout"
+    }
+  },
+  "modelPage": {
+    "nav": {
+      "label": "Main",
+      "models": "Models",
+      "brands": "Brands",
+      "finance": "Finance",
+      "showrooms": "Showrooms"
+    },
+    "buyBox": {
+      "trim": "Trim",
+      "singleTrim": "One trim",
+      "priceNote": "Demo price, not a quote",
+      "testDrive": "Book a test drive",
+      "save": "Save configuration",
+      "saved": "Saved",
+      "saveNote": "Saves this model and the trim you picked.",
+      "savedNote": "Saved on this device. Press again to remove.",
+      "configure": "Configure this car"
+    },
+    "figure": {
+      "power": "Power",
+      "zeroTo100": "0–100 km/h",
+      "topSpeed": "Top speed",
+      "torque": "Torque",
+      "range": "Range",
+      "drive": "Drive"
+    },
+    "drive": {
+      "rwd": "Rear-wheel drive",
+      "fwd": "Front-wheel drive",
+      "awd": "All-wheel drive"
+    },
+    "spec": {
+      "power": "Power",
+      "torque": "Torque",
+      "zeroTo100": "0–100 km/h",
+      "topSpeed": "Top speed",
+      "drive": "Drive",
+      "consumption": "Consumption",
+      "co2": "CO2",
+      "range": "Range",
+      "length": "Length",
+      "width": "Width",
+      "height": "Height",
+      "boot": "Boot",
+      "weight": "Weight",
+      "seats": "Seats"
+    },
+    "group": {
+      "performance": "Performance",
+      "efficiency": "Efficiency",
+      "dimensions": "Dimensions"
+    },
+    "about": {
+      "title": "About this car",
+      "body": "{model} is part of the {marque} range at Pharos Motors. Book a test drive at any of our three showrooms, and nothing is payable online."
+    },
+    "specs": {
+      "title": "Specifications",
+      "thinTitle": "We have not published figures for this variant.",
+      "thinBody": "Ask us and we will send the full specification, or book a test drive and we will walk you through the car.",
+      "source": "Figures from the {market} specification."
+    },
+    "related": {
+      "label": "More from this marque",
+      "previous": "Previous",
+      "next": "Next",
+      "all": "All {marque} models"
+    },
+    "body": {
+      "suv": "SUV",
+      "saloon": "Saloon",
+      "hatch": "Hatch",
+      "coupe": "Coupé",
+      "gran-coupe": "Gran Coupé",
+      "convertible": "Convertible",
+      "touring": "Touring",
+      "roadster": "Roadster"
+    },
+    "photoCredit": "Photograph:",
+    "photoUse": "press and editorial use only",
+    "photoLicence": "Legal notices"
+  },
+  "site": {
+    "signature": {
+      "home": "Pharos Motors — Home",
+      "close": "Close",
+      "secondary": "More destinations",
+      "discover": "Explore the marques",
+      "allBrands": "All brands",
+      "preferences": "Display preferences",
+      "darkMode": "Dark theme",
+      "account": "Local profile",
+      "explore": "Explore {marque}",
+      "marques": {
+        "bmw": {
+          "name": "BMW",
+          "model": "BMW M3",
+          "alt": "Green BMW M3 seen head-on on a tree-lined road"
+        },
+        "mini": {
+          "name": "MINI",
+          "model": "MINI John Cooper Works",
+          "alt": "White MINI John Cooper Works with a red roof by the New York waterfront"
+        },
+        "rolls-royce": {
+          "name": "Rolls-Royce",
+          "model": "Rolls-Royce Spectre",
+          "alt": "Olive Rolls-Royce Spectre outside a red brick building"
+        }
+      }
+    },
+    "navLabel": "Main",
+    "nav": {
+      "models": "Models",
+      "brands": "Brands",
+      "finance": "Finance",
+      "showrooms": "Showrooms",
+      "collection": "Saved",
+      "cart": "Cart",
+      "currency": "EGP / USD",
+      "account": "Local Profile",
+      "testdrive": "Test drive",
+      "currencyLive": "Live rate: {rate} EGP to the US dollar",
+      "currencyFallback": "demo rate",
+      "currencyFallbackLong": "Fixed demo rate, live rate unavailable",
+      "fxFallbackLine": "USD prices on this site are converted at the fixed demo rate of {rate} EGP to the dollar, not at today’s rate."
+    },
+    "legal": "Pharos Motors is a concept project built for a portfolio. Not affiliated with BMW Group. Prices are fictional demo figures.",
+    "priceAsOf": "Price as of {date}",
+    "whatsapp": "Message us on WhatsApp",
+    "whatsappModel": "Hello Pharos Motors, I am interested in the {model}.",
+    "theme": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "footerPlace": "Concept showroom · Alexandria, Egypt",
+    "footer": {
+      "instagram": "Instagram",
+      "whatsapp": "WhatsApp",
+      "newsletter": "Newsletter",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "cookies": "Cookies",
+      "demoNote": "Demo links",
+      "instagramDemo": "Instagram (demo)",
+      "whatsappDemo": "WhatsApp (demo)",
+      "whatsappStatus": "This concept showroom has no WhatsApp account connected.",
+      "demoHint": "No account is linked. These are placeholders in a concept project."
+    },
+    "skipToContent": "Skip to content",
+    "menu": "Menu",
+    "close": "Close menu"
+  },
+  "requestPage": {
+    "eyebrow": "Request",
+    "title": "Drive it, or get an offer",
+    "intro": "Tell us which car and when. A showroom advisor confirms by phone. Nothing is payable, and we never ask for an ID or passport.",
+    "concept": "Concept showroom. This request stays in your browser and is not sent to anyone.",
+    "typeLabel": "What do you need?",
+    "type": {
+      "drive": "Test drive",
+      "driveNote": "Pick a showroom and a time to drive it.",
+      "offer": "Price offer",
+      "offerNote": "A written EGP offer from the showroom."
+    },
+    "fields": {
+      "model": "Model",
+      "modelPlaceholder": "Choose a model",
+      "name": "Full name",
+      "phone": "Mobile number",
+      "phoneHint": "Egyptian mobile, 11 digits starting with 01",
+      "showroom": "Showroom",
+      "showroomPlaceholder": "Choose a showroom",
+      "date": "Preferred day",
+      "datePlaceholder": "Choose a day",
+      "hoursNote": "Open Sunday to Thursday, 9:00 to 21:00. Closed Friday and Saturday.",
+      "consent": "I understand this is a concept project: my details stay in this browser and nobody will contact me."
+    },
+    "dateOffer": "Day to call you",
+    "submit": "Send request",
+    "errorSummary": "Please check {count, plural, one {# field} other {# fields}} below.",
+    "errors": {
+      "model": "Choose a model.",
+      "name": "Enter your full name.",
+      "phone": "Enter a valid Egyptian mobile number, 11 digits.",
+      "showroom": "Choose a showroom.",
+      "date": "Choose a day.",
+      "consent": "Please confirm to continue."
+    },
+    "success": {
+      "eyebrow": "Request received",
+      "titleDrive": "Your test drive request is in",
+      "titleOffer": "Your offer request is in",
+      "reference": "Reference",
+      "body": "This is a concept project, so no advisor will call. In a real showroom this is the moment you would hear back within one working day.",
+      "summary": "Your request",
+      "rows": {
+        "type": "Type",
+        "model": "Model",
+        "showroom": "Showroom",
+        "when": "When",
+        "name": "Name",
+        "phone": "Mobile"
+      },
+      "another": "Make another request",
+      "browse": "Back to the catalogue",
+      "stored": "Saved on this device only."
+    },
+    "aside": {
+      "hoursTitle": "Showroom hours",
+      "hours": "Sunday to Thursday, 9:00 to 21:00. Closed Friday and Saturday.",
+      "askTitle": "What we ask for",
+      "ask": "Your name, a mobile number, the model, a showroom and a time. Nothing else.",
+      "neverTitle": "What we never ask for",
+      "never": "No ID number, no passport, no card details. There is no payment anywhere on this site."
+    }
+  },
+  "showroomsPage": {
+    "eyebrow": "Visit",
+    "title": "Three concept showrooms",
+    "intro": "Cairo, Alexandria and the North Coast. Walk in, or book a test drive and we will have the car ready.",
+    "concept": "Concept showrooms. The addresses are fictional and the phone numbers do not ring anywhere.",
+    "hoursTitle": "Opening hours",
+    "days": {
+      "open": "Sunday to Thursday",
+      "closed": "Friday and Saturday"
+    },
+    "closed": "Closed",
+    "phone": "Phone",
+    "address": "Address",
+    "directions": "Directions",
+    "showOnMap": "Show on map",
+    "selected": "Shown on the map",
+    "book": "Book a test drive here",
+    "mapTitle": "Map of {name}",
+    "mapNote": "The map shows the surrounding area only. The address is fictional.",
+    "tz": "Cairo time",
+    "range": "{from} to {to}"
+  },
+  "financePage": {
+    "eyebrow": "Finance",
+    "title": "Estimate your monthly payment",
+    "intro": "Egyptian banks lend against the car, usually with a down payment and a fixed term. Set the numbers below and see what a bank loan could cost each month.",
+    "estimate": "Estimate only. Financing is provided by bank partners, not by Pharos Motors. Real rates, fees and insurance come from the bank.",
+    "car": "Car",
+    "carPlaceholder": "Choose a car",
+    "price": "Car price (EGP)",
+    "priceNote": "Demo price. Edit it to try another figure.",
+    "down": "Down payment",
+    "downPct": "Down payment (%)",
+    "downEgp": "Down payment (EGP)",
+    "term": "Term",
+    "months": "{n} months",
+    "rate": "Interest rate (% per year)",
+    "rateNote": "An example rate, not a quote. Banks set their own.",
+    "method": "Rate type",
+    "flat": "Flat rate",
+    "flatNote": "Interest on the full amount for the whole term.",
+    "reducing": "Reducing balance",
+    "reducingNote": "Interest on what is still owed each month.",
+    "result": "Monthly payment",
+    "perMonth": "per month for {n} months",
+    "loan": "Amount financed",
+    "interest": "Total interest",
+    "total": "Total repaid to the bank",
+    "paidUpfront": "Paid upfront",
+    "excluded": "Bank fees, insurance and registration are not included.",
+    "errors": {
+      "price": "Enter a car price above zero.",
+      "down": "The down payment cannot be more than the price.",
+      "rate": "Enter a rate between 0 and 60."
+    },
+    "cta": "Request a test drive or offer",
+    "empty": "Enter a price to see an estimate."
+  },
+  "brandsPage": {
+    "eyebrow": "Brands",
+    "title": "Three marques, one roof",
+    "intro": "BMW, MINI and Rolls-Royce, each kept in its own register. Open a marque to see its models.",
+    "models": "{count} models",
+    "cta": "See the models",
+    "concept": "Concept showroom. Prices are demo figures and every request is illustrative."
+  },
+  "configurator": {
+    "titleSuffix": "Configure",
+    "eyebrow": "Configure",
+    "yourBuild": "Your build",
+    "basePrice": "Base price",
+    "total": "Total",
+    "included": "Included",
+    "notAdded": "Not added",
+    "demoNote": "Demo price, not a quote. Price as of {date}. Nothing is payable online.",
+    "bookDrive": "Book a test drive",
+    "share": "Share this build",
+    "copied": "Link copied",
+    "copyManually": "Copy this link:",
+    "blockedBecause": "Because your build already has",
+    "keepCurrent": "Keep what I have",
+    "switchTo": "Switch to",
+    "removePackage": "Remove",
+    "addedWith": "Added with your package:",
+    "group": {
+      "colour": "Paint",
+      "wheels": "Wheels",
+      "interior": "Interior",
+      "package": "Packages",
+      "accessory": "Accessories"
+    },
+    "stageRenderNote": "Illustrative paint preview. The image changes with the selected colour.",
+    "stagePhotoNote": "The stage photograph shows this car in {paint}. In a real showroom your paint would be confirmed there; here nothing is ordered.",
+    "stagePhotoNoteNoPaint": "The stage is a press photograph of this model, not a render of your build. In a real showroom paint and wheels would be confirmed there; here nothing is ordered.",
+    "rejectedNote": "Some selections in this build are unavailable or incompatible. The configurator kept the valid choices and filled any missing groups with included options.",
+    "reviewBuild": "Review build",
+    "trimLabel": "Trim",
+    "notAvailableWith": "Not with",
+    "trims": "Choose a trim",
+    "trimWheelChanged": "{wheel} is not offered on the {trim}, so this build carries the wheel below.",
+    "optionsDemoNote": "Options are a generic demo set shared across the range, not this model’s published equipment list."
+  },
+  "homeRail": {
+    "kicker": "Concept showroom · Alexandria · not affiliated with BMW Group",
+    "titleA": "One room.",
+    "titleB": "Three houses.",
+    "sideTitle": "Fifteen models, five per marque",
+    "sideBody": "Every price in the open. Built as a portfolio piece: showroom names and prices are fictional demo figures.",
+    "capLeft": "The room · Alexandria",
+    "capRight": "BMW · MINI · Rolls-Royce",
+    "ticker": "BMW · MINI · Rolls-Royce · {models} models · {variants} variants · Prices in {currency} · Concept showroom · Alexandria ·",
+    "rangeTitle": "The range.",
+    "rangeMetaModels": "{count} models",
+    "rangeMetaVariants": "{count} variants",
+    "rangeMetaScroll": "Scroll sideways",
+    "housesTitle": "Three houses.",
+    "housesMetaOne": "One address",
+    "housesMetaFive": "Five models each",
+    "marqueCount": "Marque {n} · {count} models",
+    "from": "From",
+    "cfgKicker": "Configurator · 318i",
+    "cfgTitleA": "Make it",
+    "cfgTitleB": "yours.",
+    "cfgBody": "Paint, wheels, interior, packages. Every option priced on its own row, the total moving as you pick. This is a demo configurator: nothing is reserved and no showroom is contacted.",
+    "cfgThisBuild": "Featured configuration",
+    "cfgTotal": "Build total",
+    "cfgOpen": "Open the configurator",
+    "included": "Included",
+    "roomsTitle": "Three rooms.",
+    "roomsMetaOne": "Cairo · Alexandria",
+    "roomsMetaTwo": "North Coast",
+    "roomK": "Room {n}",
+    "roomGo": "Book a test drive",
+    "note": "Pharos Motors is a concept project built for a portfolio. Not affiliated with BMW Group. Prices are fictional demo figures. Showroom names, addresses and phone numbers are placeholders.",
+    "heroCta": "Explore the models",
+    "cfgPaint": "Paint",
+    "cfgWheels": "Wheels",
+    "cfgInterior": "Interior"
+  },
+  "modelRail": {
+    "crumbModels": "Models",
+    "fromDemo": "From · demo price",
+    "frames": "{name} · {count, plural, one {# frame} other {# frames}}",
+    "selected": "Selected",
+    "from": "From",
+    "configureThis": "Configure this model",
+    "specsTitle": "The <bdi>{name}</bdi>",
+    "specsNote": "Published figures only",
+    "marketSG": "Singapore market car",
+    "specsMarketFallback": "Market figures",
+    "notPublished": "Not published",
+    "buildTitleA": "Build it",
+    "buildTitleB": "your way",
+    "buildCta": "Open the configurator",
+    "spec": {
+      "power": "Power",
+      "torque": "Torque",
+      "zeroTo100": "0–100 km/h",
+      "topSpeed": "Top speed",
+      "drive": "Drive",
+      "transmission": "Transmission",
+      "seats": "Seats",
+      "boot": "Boot",
+      "length": "Length",
+      "width": "Width",
+      "height": "Height",
+      "consumption": "Consumption",
+      "bootOpen": "Boot, roof open",
+      "bootClosed": "Boot, roof closed",
+      "consumptionWltp": "Consumption (WLTP)"
+    },
+    "unit": {
+      "hp": "hp",
+      "ps": "PS",
+      "bhp": "bhp",
+      "kw": "kW",
+      "Nm": "Nm",
+      "s": "s",
+      "kmh": "km/h",
+      "l": "L",
+      "mm": "mm",
+      "to100": "to 100 km/h",
+      "consumption": "l/100 km",
+      "consumptionKwh": "kWh/100 km"
+    },
+    "unitFull": {
+      "ps": "Metric horsepower",
+      "bhp": "Brake horsepower"
+    },
+    "power": {
+      "petrol": "Petrol",
+      "electric": "Electric",
+      "mild-hybrid": "Mild hybrid",
+      "plug-in-hybrid": "Plug-in hybrid"
+    },
+    "drive": {
+      "rwd": "rear-wheel drive",
+      "awd": "all-wheel drive",
+      "fwd": "front-wheel drive"
+    },
+    "priceNote": "Price as of {date} · subject to change",
+    "marketEgypt": "Egyptian specification and availability unconfirmed.",
+    "whatsappCta": "Message us on WhatsApp about this model",
+    "testDrive": "Book a test drive",
+    "photoAlt": "{model}, frame {frame} of {total}",
+    "specsPending": "Specifications not published yet",
+    "marketMY": "Malaysian market car",
+    "marketIL": "Israeli market car",
+    "marketUK": "UK market car",
+    "marketDE": "German market car",
+    "marketAPAC": "Asia-Pacific market car",
+    "marketINTL": "International figures",
+    "specsTrimLabel": "Select a trim to view its specifications",
+    "specsDocuments": "Manufacturer documents",
+    "specsSourceLink": "Manufacturer document {index}",
+    "relatedModels": "Related models",
+    "specsYear": "Model year {year}",
+    "specsNotes": "Notes",
+    "driveName": {
+      "rwd": "RWD",
+      "awd": "AWD",
+      "fwd": "FWD"
+    },
+    "transmission": {
+      "oneSpeedAutomatic": "1-speed automatic",
+      "sixSpeedManual": "6-speed manual",
+      "sevenSpeedAutomatic": "7-speed automatic",
+      "sevenSpeedDualClutch": "7-speed dual clutch",
+      "eightSpeedMSteptronic": "8-speed M Steptronic",
+      "eightSpeedAutomatic": "8-speed automatic",
+      "other": "As published",
+      "dualClutchAutomatic": "Dual-clutch automatic"
+    },
+    "compareThis": "Compare"
+  },
+  "brandsRail": {
+    "kicker": "Three marques",
+    "titleA": "Three",
+    "titleB": "houses.",
+    "sideTitle": "One address",
+    "sideBody": "Five models each. The showroom sells the range, not a favourite, so the three bands are the same size.",
+    "marqueCount": "Marque {n} · {count} models",
+    "from": "From",
+    "seeRange": "See the range",
+    "note": "Prices are fictional demo figures. The showroom covers {models, plural, one {# model} other {# models}} and {variants, plural, one {# variant} other {# variants}}."
+  },
+  "showroomsRail": {
+    "kicker": "Three rooms",
+    "titleA": "Three",
+    "titleB": "rooms.",
+    "sideBody": "Each room keeps its own diary, so a test drive is booked with the room that has the car.",
+    "room": "Room {n}",
+    "book": "Book a test drive",
+    "strip": "Three rooms, one range.",
+    "note": "Showroom names, addresses and phone numbers are fictional placeholders, as are the map coordinates. Nothing here dials a real number.",
+    "hours": "Sunday to Thursday, 09:00 to 21:00 · closed Friday and Saturday",
+    "map": "Illustrative location, not a real showroom",
+    "mapIllustrative": "Illustrative location, not a real showroom"
+  },
+  "financeRail": {
+    "kicker": "Finance · illustrative estimates",
+    "titleA": "What it",
+    "titleB": "costs.",
+    "sideTitle": "No rate is quoted",
+    "sideBody": "The monthly figure is the amount left after the down payment, divided by the number of months. A real agreement carries interest, fees and a credit check on top of that.",
+    "depositLine": "Deposit {pct}% · {amount}",
+    "perMonth": " / month",
+    "termLine": "{months} months · 0% illustration",
+    "note": "Arithmetic, not an offer. The page shows where a rate, a fee and an APR would sit; none of them is invented here.",
+    "headTerm": "Term",
+    "headTotal": "Amount over term",
+    "headMonthly": "Per month",
+    "months": "{months} months",
+    "foot": "Estimate for {model} · {variant} with a {pct, number}% deposit. The balance is divided by the selected term. Interest, fees and insurance are excluded. This is an illustration and carries no financing offer.",
+    "pickModel": "Model",
+    "pickVariant": "Variant",
+    "deposit": "Deposit",
+    "term": "Term"
+  },
+  "configureRail": {
+    "kicker": "The configurator",
+    "titleA": "Make",
+    "titleB": "it yours.",
+    "sideTitle": "Price moves as you pick",
+    "sideBody": "Every option is priced on the row. The total at the foot of the page is the build. This is a demo configurator: nothing is reserved and no showroom is contacted.",
+    "summaryLabel": "{model} · {trim} · build total",
+    "base": "Base",
+    "options": "Options",
+    "addToCollection": "Save configuration",
+    "optionCount": "{count, plural, one {# option} other {# options}}",
+    "removed": "removed.",
+    "note": "Option prices are fictional demo figures held per variant. Configuration rules come from the project's own configurator data, not from a manufacturer.",
+    "trims": "Trims",
+    "trimTitle": "Trim",
+    "trimCount": "{count, plural, one {# trim} other {# trims}}",
+    "reset": "Start again",
+    "resetNote": "Cleared. Back to what the trim includes.",
+    "trimAdjusted": "The trim changed. Options that do not carry over have been removed or replaced with included choices.",
+    "summaryLabelPlain": "{model} · build total",
+    "optionsDemoNote": "Options are a generic demo set shared across the range, not this model’s published equipment list.",
+    "photoNote": "Reference photo. It does not change with the colour you pick."
+  },
+  "testDriveRail": {
+    "kicker": "Test drive · by appointment",
+    "titleA": "Drive",
+    "titleB": "it.",
+    "sideTitle": "No payment form",
+    "sideBody": "Nothing is sent from this page: your request is saved in this browser and no advisor will call. In a real showroom a person would check the car and the date and come back to you.",
+    "carTitle": "The car",
+    "carFrom": "from",
+    "roomTitle": "The room",
+    "nextTitle": "What would happen in a real showroom",
+    "next1": "The room would check the car against the day you picked.",
+    "next2": "An advisor would call you to agree the time.",
+    "next3": "You would visit. Nothing is paid before that.",
+    "formTitle": "Your request",
+    "formNote": "Simulation",
+    "foot": "Nothing you type is sent anywhere. Only the non-personal demo request details are saved in this browser. The showroom numbers are placeholders."
+  },
+  "checkoutRail": {
+    "kicker": "Reservation demo",
+    "titleA": "Try a",
+    "titleB": "reservation.",
+    "sideTitle": "A browser simulation",
+    "sideBody": "Review your saved builds and try the reservation flow using sample details. Nothing is sent and no showroom will contact you.",
+    "buildTitle": "Your build",
+    "buildCount": "{count, plural, =0 {no cars} one {# car} other {# cars}}",
+    "empty": "Save a configuration to preview the reservation demo.",
+    "total": "Total, demo figures",
+    "reserveNote": "The displayed price is a fictional estimate. The simulation does not reserve a car or take a payment.",
+    "nextTitle": "How the demo works",
+    "next1": "Choose a fictional showroom and a day.",
+    "next2": "Enter sample contact details to try the form.",
+    "next3": "See a reference generated in this tab.",
+    "formTitle": "Demo request",
+    "formStep": "Simulation",
+    "fields": {
+      "name": "Full name",
+      "phone": "Mobile",
+      "email": "Email",
+      "showroom": "Showroom",
+      "showroomPlaceholder": "Choose a showroom",
+      "date": "Date",
+      "datePlaceholder": "Choose a day",
+      "notes": "Notes",
+      "consent": "I understand this is a simulation. No car will be reserved and no payment or follow-up will occur.",
+      "phoneHint": "+20 1XX XXX XXXX",
+      "notesHint": "Optional sample note",
+      "emailOptional": "Email (optional)",
+      "addNote": "Add a note",
+      "hideNote": "Hide the note"
+    },
+    "groups": {
+      "paint": "Paint",
+      "wheels": "Wheels",
+      "interior": "Interior",
+      "package": "Package",
+      "accessory": "Accessory"
+    },
+    "included": "Included",
+    "errors": {
+      "phone": "Enter a valid Egyptian mobile number, 11 digits.",
+      "email": "Enter a valid email address, or leave it empty.",
+      "showroom": "Choose a showroom.",
+      "date": "Choose a day.",
+      "consent": "Please confirm to continue.",
+      "name": "Enter your name."
+    },
+    "errorSummary": "Check the highlighted fields before continuing.",
+    "submit": "Simulate reservation",
+    "sentTitle": "Simulation complete",
+    "reference": "Demo reference",
+    "sentBody": "Your browser generated a demonstration reference. No request was sent and no advisor will call.",
+    "stored": "The reference resets when you reload this page.",
+    "backToModels": "Back to the catalogue",
+    "home": "Back to the home page",
+    "note": "Use sample contact details. Entries are kept only in this page’s memory."
+  },
+  "collectionRail": {
+    "kicker": "{count, plural, =0 {No saved builds} one {# saved build} other {# saved builds}}",
+    "titleA": "Your",
+    "titleB": "builds.",
+    "sideTitle": "Kept as you left them",
+    "sideBody": "Reopen your saved trim and options to continue editing your build.",
+    "build": "Build {n}",
+    "ready": "Configuration saved",
+    "unavailableBuild": "Unavailable configuration",
+    "adjustedBuild": "This build contains an unavailable or incompatible selection. The summary reflects the options that can still be used.",
+    "draft": "{count, plural, one {Draft · # step left} other {Draft · # steps left}}",
+    "rows": {
+      "variant": "Variant"
+    },
+    "groups": {
+      "paint": "Paint",
+      "wheels": "Wheels",
+      "interior": "Interior",
+      "package": "Package",
+      "accessories": "Accessories"
+    },
+    "included": "included",
+    "total": "Build total",
+    "resume": "Resume",
+    "startTitle": "Start a new build",
+    "startBody": "{count, plural, one {# model to choose from.} other {# models to choose from.}}",
+    "noteTitle": "Demo state",
+    "noteBody": "Saved builds are demo state on this project. No name, phone or email is stored with them.",
+    "sendAll": "Preview reservation demo",
+    "savedBuildsSection": "Saved builds",
+    "favoritesTitle": "Favourites",
+    "favoritesEmpty": "You have no favourites yet.",
+    "browseModels": "Browse models",
+    "addFavorite": "Add {name} to favourites",
+    "removeFavorite": "Remove {name} from favourites",
+    "favorite": "Add to favourites",
+    "favorited": "Saved to favourites"
+  },
+  "compareRail": {
+    "kicker": "Saved build comparison",
+    "titleA": "Side by",
+    "titleB": "side.",
+    "sideTitle": "Two builds, one table",
+    "sideBody": "Compare your first two saved builds, including selected options and totals. Rows with different choices or amounts are marked.",
+    "builds": "Builds",
+    "difference": "Difference between totals",
+    "back": "Back to the configurator",
+    "needTitle": "Start a build to compare",
+    "needBody": "{count, plural, =0 {Save two builds in the configurator and they appear here side by side.} other {You have one saved build. Save a second one and they appear here side by side.}}",
+    "tickOn": "Add {name} to the comparison",
+    "tickOff": "Remove {name} from the comparison",
+    "clear": "Clear",
+    "compareModels": "Compare",
+    "needTwo": "Pick one more to compare",
+    "modelKicker": "Models · side by side",
+    "modelTitle": "Compare models",
+    "modelTable": "Model comparison",
+    "savedTable": "Compare saved builds",
+    "specification": "Specification",
+    "modelSelectionCount": "{count, plural, =0 {No cars selected} one {# car selected} other {# cars selected}}",
+    "scrollColumns": "Scroll the table to see every column.",
+    "differs": "Values differ",
+    "noOption": "None selected",
+    "modelTitleA": "Two cars,",
+    "modelTitleB": "one table.",
+    "modelSideTitle": "Like for like",
+    "modelSideBody": "Compare the base price, powertrain, power, acceleration, seats and boot space of up to three cars. A square marks rows with confirmed differences.",
+    "modelNote": "Figures are for the lowest priced trim shown for each model. See the model pages for source documents and market qualifications.",
+    "rows": {
+      "price": "Base price",
+      "engine": "Powertrain",
+      "power": "Power",
+      "zeroTo100": "0–100 km/h",
+      "seats": "Seats",
+      "boot": "Boot",
+      "drive": "Drive",
+      "torque": "Torque",
+      "topSpeed": "Top speed",
+      "length": "Length"
+    },
+    "units": {
+      "power": "kW",
+      "zeroTo100": "s",
+      "boot": "L",
+      "torque": "Nm",
+      "topSpeed": "km/h",
+      "length": "mm"
+    },
+    "drivetrain": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "mild-hybrid": "Mild hybrid",
+      "hybrid": "Hybrid",
+      "plug-in-hybrid": "Plug-in hybrid",
+      "electric": "Electric",
+      "unknown": "Not recorded"
+    },
+    "pickLabel": "Add a car",
+    "pickCta": "Add",
+    "removeChip": "Remove {name}",
+    "diffOnly": "Differences only",
+    "diffHint": "Rows every car shares are hidden.",
+    "notPublished": "Not published",
+    "maxNote": "Three cars at a time.",
+    "emptyPick": "Pick up to three cars to compare.",
+    "driveTypes": {
+      "rwd": "Rear-wheel drive",
+      "fwd": "Front-wheel drive",
+      "awd": "All-wheel drive"
+    },
+    "modelTitleA3": "Three cars,"
+  },
+  "legalRail": {
+    "kicker": "The small print",
+    "titleA": "Legal,",
+    "titleB": "plainly.",
+    "sideTitle": "Concept, not a dealership",
+    "sideBody": "Pharos Motors is a portfolio project. Nothing here is an offer, a price, a finance agreement or a booking.",
+    "updated": "Last updated 6 December 2026",
+    "privacy": {
+      "title": "Privacy",
+      "p1": "This is a concept project with no database, no accounts and no analytics. One small server renders the pages and fetches a single exchange rate; nothing you type into a form is sent to it.",
+      "p2": "A test drive or offer request keeps the name, phone number, car, showroom and date in this browser, under the key pharos:requests:v1, for the length of the request. Nothing sends it anywhere.",
+      "p3": "Everything else stays in this browser and nowhere else. Local storage holds four keys: pharos-theme for your theme, persist:pharos for saved builds, saved cars, the compare list, recently viewed cars and your local profile, pharos.newsletter for the newsletter form, and pharos:requests:v1 for requests. One cookie, pharos-currency, records your currency choice so pages arrive already priced in it; that cookie is the only thing sent back to the server and it carries no personal data. To delete any of it, use the reset control on the profile page, remove a build or car, or clear site data for this domain in your browser settings.",
+      "p4": "Egypt's Personal Data Protection Law 151/2020 treats an online identifier as personal data. That is why this page exists and why the project collects nothing."
+    },
+    "terms": {
+      "title": "Terms",
+      "p1": "Showroom names, addresses, phone numbers, prices and financing figures on this site are fictional demo values. They do not form an offer, quote or contract. Vehicle pages link to manufacturer documents for the selected trim and identify the source market. Differences in configuration, generation or measurement method are noted where relevant. Unverified figures are omitted.",
+      "p2": "Vehicle names, photographs and marques belong to their owners. This project is not affiliated with, endorsed by or authorised by BMW Group, MINI or Rolls-Royce.",
+      "p3": "Nothing on this site creates an obligation on either side."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "p1": "No tracking cookies, no advertising pixels, no analytics.",
+      "p2": "Local storage holds pharos-theme, persist:pharos, pharos.newsletter and pharos:requests:v1. One cookie, pharos-currency, records the currency you picked so the server can render prices in it. No key is a tracking key.",
+      "p3": "Clearing site data in your browser removes all of them."
+    }
+  },
+  "notFound": {
+    "kicker": "404",
+    "titleA": "This page",
+    "titleB": "is not here.",
+    "body": "The address may be old, or the page may never have existed. The range is one tap away.",
+    "back": "Back to the range"
+  },
+  "account": {
+    "kicker": "Your account",
+    "titleA": "Your",
+    "titleB": "account.",
+    "sideTitle": "Stays in the browser",
+    "sideBody": "A name, an optional email and the builds you saved. Nothing is uploaded, there is no server, and clearing this browser clears all of it.",
+    "profile": "Profile",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email, optional",
+    "emailPlaceholder": "you@example.com",
+    "save": "Save profile",
+    "saved": "Saved in this browser",
+    "savedEmpty": "Nothing saved yet",
+    "builds": "Saved builds",
+    "buildsCount": "{count, plural, one {# build} other {# builds}}",
+    "buildsEmpty": "No saved build yet. Open a model, configure it and add it to the collection.",
+    "open": "Open",
+    "delete": "Delete",
+    "clearAll": "Delete every build",
+    "local": "Nothing leaves this browser. There is no account server in this project.",
+    "options": "{count, plural, one {# option} other {# options}}"
+  },
+  "newsletterRail": {
+    "kicker": "The list",
+    "titleA": "One email",
+    "titleB": "a month.",
+    "sideTitle": "A concept page",
+    "sideBody": "This page previews the concept showroom’s monthly newsletter.",
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Save it here",
+    "saved": "Saved in this browser",
+    "savedBody": "Nothing was sent. This page exists to show where a newsletter signup would sit in a real showroom.",
+    "clear": "Forget it",
+    "note": "No account, no server, no tracking pixel.",
+    "closedTitle": "Not open yet",
+    "closedBody": "Signup is closed because the concept showroom has no mailing service."
+  },
+  "dealersRail": {
+    "mapIllustrative": "Illustrative location, not a real showroom"
+  }
+}

@@ -1,0 +1,26 @@
+/* Pharos Motors — Range Rail tokens. Light is the base; dark is the default theme. */
+:root {
+  --bg: #ffffff;
+  --surface: #f1f1ee;
+  --border: #0d0d0b;
+  --text: #0d0d0b;
+  --muted: #6e6e68;
+  --accent: #ffd400;
+  --accent-text: #0d0d0b;
+  --accent-contrast: #0d0d0b;
+  --radius: 0px;
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-body: "Archivo", system-ui, sans-serif;
+  --font-arabic: "Noto Sans Arabic", "Archivo", sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0b0a;
+  --surface: #181817;
+  --border: #f2f0ea;
+  --text: #f2f0ea;
+  --muted: #9a9a92;
+  --accent: #ffd400;
+  --accent-text: #0b0b0a;
+  --accent-contrast: #0b0b0a;
+}

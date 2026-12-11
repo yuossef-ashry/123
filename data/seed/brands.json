@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bmw",
+    "name": "BMW",
+    "slug": "bmw",
+    "theme": "bmw",
+    "logoText": "BMW",
+    "tagline": {
+      "en": "Sheer driving pleasure",
+      "ar": "متعة القيادة الخالصة"
+    }
+  },
+  {
+    "id": "mini",
+    "name": "MINI",
+    "slug": "mini",
+    "theme": "mini",
+    "logoText": "MINI",
+    "tagline": {
+      "en": "Big love, small package",
+      "ar": "شخصية كبيرة في حجم صغير"
+    }
+  },
+  {
+    "id": "rolls-royce",
+    "name": "Rolls-Royce",
+    "slug": "rolls-royce",
+    "theme": "rolls-royce",
+    "logoText": "ROLLS-ROYCE",
+    "tagline": {
+      "en": "Effortless, by design",
+      "ar": "رفاهية بلا جهد"
+    }
+  }
+]

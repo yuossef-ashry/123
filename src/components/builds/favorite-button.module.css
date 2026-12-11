@@ -1,0 +1,33 @@
+.favorite {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-inline: 8px;
+  border: 2px solid var(--ink);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.favorite:hover,
+.favorite[aria-pressed="true"] {
+  background: var(--yellow);
+  color: var(--on-accent);
+}
+
+.favorite:focus-visible {
+  outline-offset: -4px;
+  outline-color: currentColor;
+}
+
+.heart {
+  font-family: system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1;
+}

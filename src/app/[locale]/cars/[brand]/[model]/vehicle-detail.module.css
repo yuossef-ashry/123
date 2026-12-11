@@ -1,0 +1,51 @@
+.trimNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 56px 16px;
+}
+
+.trimNav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 14px;
+  border: 2px solid var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.trimNav a[aria-current="true"] {
+  background: var(--ink);
+  color: var(--on-accent);
+}
+
+.sources {
+  padding-block-start: 16px;
+  overflow-wrap: anywhere;
+}
+
+.sources h3 {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.sources li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.relatedTitle {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .trimNav {
+    padding-inline: 18px;
+  }
+}

@@ -1,0 +1,437 @@
+[
+  {
+    "id": "bmw-3-series",
+    "brandId": "bmw",
+    "slug": "3-series",
+    "name": "BMW 3 Series Sedan",
+    "series": "3 Series",
+    "body": "saloon",
+    "isPerformance": false,
+    "tagline": {
+      "en": "The sport sedan benchmark",
+      "ar": "معيار السيدان الرياضية"
+    },
+    "sourceUrl": "https://www.bmw.com.sg/en/all-models/3-series/bmw-3-series-sedan/bmw-3-series-sedan-technical-data.html",
+    "sourceMarket": "SG",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/3-series.jpg",
+    "gallery": [],
+    "variantIds": ["bmw-3-series-m340i-xdrive", "bmw-3-series-318i"],
+    "card": "/images/models/3-series-card.jpg",
+    "photo": {
+      "caption": "Blue 3 Series on a concrete jetty/coastal road beside calm water",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90657634",
+      "original": "https://content.presspage.com/uploads/3243/bef9b0dc-caa2-4f82-8d31-ce0d22b7a3bb/P90657634_highRes_the-new-bmw-3-series.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "bmw-5-series",
+    "brandId": "bmw",
+    "slug": "5-series",
+    "name": "BMW 5 Series Sedan",
+    "series": "5 Series",
+    "body": "saloon",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Business class, driver first",
+      "ar": "درجة رجال الأعمال والسائق أولاً"
+    },
+    "sourceUrl": "https://www.bmw.com.sg/en/all-models/5-series/sedan/bmw-5-series-sedan-technical-data.html",
+    "sourceMarket": "SG",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/5-series.jpg",
+    "gallery": [],
+    "variantIds": ["bmw-5-series-530i", "bmw-5-series-520i"],
+    "card": "/images/models/5-series-card.jpg",
+    "photo": {
+      "caption": "Dark blue 5 Series on a country road at dusk, motion blur through foreground grasses",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90507220",
+      "original": "https://content.presspage.com/uploads/3243/e877dbb4-9962-4a7f-a4ee-405388d29b53/P90507220_highRes_the-all-new-2024-bmw.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "bmw-x5",
+    "brandId": "bmw",
+    "slug": "x5",
+    "name": "BMW X5",
+    "series": "X",
+    "body": "suv",
+    "isPerformance": false,
+    "tagline": {
+      "en": "The original sports activity vehicle",
+      "ar": "سيارة الدفع الرباعي الرياضية الأصلية"
+    },
+    "sourceUrl": "https://www.bmw.com.my/en/all-models/x-series/x5/bmw-x5-technical-data%20.html",
+    "sourceMarket": "MY",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/x5.jpg",
+    "gallery": [],
+    "variantIds": ["bmw-x5-xdrive40i"],
+    "card": "/images/models/x5-card.jpg",
+    "photo": {
+      "caption": "X5 driving away on a rural road between green fields and trees",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90518110",
+      "original": "https://content.presspage.com/uploads/3228/bc958b5d-1e05-4b2a-8565-e653deab6746/P90518110_highRes_the-new-bmw-x5-08-23.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "bmw-i4",
+    "brandId": "bmw",
+    "slug": "i4",
+    "name": "BMW i4 Gran Coupé",
+    "series": "i",
+    "body": "gran-coupe",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Electric, still a BMW",
+      "ar": "كهربائية وما زالت BMW"
+    },
+    "sourceUrl": "https://www.bmw.com.sg/en/all-models/bmw-i/i4/bmw-i4-gran-coupe-technical-data.html",
+    "sourceMarket": "SG",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/i4.jpg",
+    "gallery": [],
+    "variantIds": ["bmw-i4-edrive35", "bmw-i4-m50"],
+    "card": "/images/models/i4-card.jpg",
+    "photo": {
+      "caption": "i4 eDrive40 on a coastal road, mountains across the water",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90546610",
+      "original": "https://content.presspage.com/uploads/3228/d6054641-10a8-44f5-9adf-a8c2db804c9f/P90546610_highRes_the-new-bmw-i4-e-dri.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "bmw-m3",
+    "brandId": "bmw",
+    "slug": "m3",
+    "name": "BMW M3 Sedan",
+    "series": "M",
+    "body": "saloon",
+    "isPerformance": true,
+    "tagline": {
+      "en": "Racing genes, four doors",
+      "ar": "جينات السباق بأربعة أبواب"
+    },
+    "sourceUrl": "https://www.bmw-m.com/en/all-models/overview-m-and-m-performance/bmw-m3-sedan/2024/bmw-m3-limousine-und-m3-competition-limousine.html",
+    "sourceMarket": "INTL",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/m3.jpg",
+    "gallery": [],
+    "variantIds": ["bmw-m3-competition-m-xdrive", "bmw-m3-competition", "bmw-m3-manual"],
+    "card": "/images/models/m3-card.jpg",
+    "photo": {
+      "caption": "Green M3 head-on on a forest road, motion blur",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90550995",
+      "original": "https://content.presspage.com/uploads/3243/cbdb75c6-3b4a-4691-bdca-3ce0a2bae640/P90550995_highRes_the-new-bmw-m3-sedan.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "mini-cooper-3-door",
+    "brandId": "mini",
+    "slug": "cooper-3-door",
+    "name": "MINI Cooper 3 Door",
+    "series": "Cooper",
+    "body": "hatch",
+    "isPerformance": false,
+    "tagline": {
+      "en": "The icon, reimagined",
+      "ar": "الأيقونة بصياغة جديدة"
+    },
+    "sourceUrl": "https://www.mini.co.il/content/dam/MINI/marketIL/mini_co_il/technical-specs-and-disclaimers-2026/june2026/40346%20MINI%20Cooper%203%20Doors.pdf",
+    "sourceMarket": "IL",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/cooper-3-door.jpg",
+    "gallery": [],
+    "variantIds": ["mini-cooper-3-door-cooper-c", "mini-cooper-3-door-cooper-s"],
+    "card": "/images/models/cooper-3-door-card.jpg",
+    "photo": {
+      "caption": "Green Cooper S crossing a stone bridge in an Italian piazza town",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90560027",
+      "original": "https://content.presspage.com/uploads/3228/95742557-6304-41e8-8a9c-7a382353a50b/P90560027_highRes_mini-cooper-s-07-202.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "mini-jcw-3-door",
+    "brandId": "mini",
+    "slug": "john-cooper-works-3-door",
+    "name": "MINI John Cooper Works 3 Door",
+    "series": "John Cooper Works",
+    "body": "hatch",
+    "isPerformance": true,
+    "tagline": {
+      "en": "Go-kart feel, track attitude",
+      "ar": "إحساس الكارت وروح الحلبة"
+    },
+    "sourceUrl": "https://www.mini.co.il/content/dam/MINI/marketIL/mini_co_il/technical-specs-and-disclaimers-2026/june2026/40346%20MINI%20Cooper%203%20Doors.pdf",
+    "sourceMarket": "IL",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/john-cooper-works-3-door.jpg",
+    "gallery": [],
+    "variantIds": ["mini-jcw-3-door-jcw"],
+    "card": "/images/models/john-cooper-works-3-door-card.jpg",
+    "photo": {
+      "caption": "White John Cooper Works on a city waterfront promenade, Manhattan skyline behind",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90595282",
+      "original": "https://content.presspage.com/uploads/3228/eac0e6f2-0dbb-43e8-ac05-6ab85801becc/P90595282_highRes_the-mini-john-cooper.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "mini-cooper-convertible",
+    "brandId": "mini",
+    "slug": "cooper-convertible",
+    "name": "MINI Cooper Convertible",
+    "series": "Cooper",
+    "body": "convertible",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Open-top, all smiles",
+      "ar": "سقف مفتوح وابتسامة دائمة"
+    },
+    "sourceUrl": "https://www.mini.co.uk/en_GB/home/range/mini-cooper-convertible/technical-data.html",
+    "sourceMarket": "UK",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/cooper-convertible.jpg",
+    "gallery": [],
+    "variantIds": ["mini-cooper-convertible-c", "mini-cooper-convertible-s"],
+    "card": "/images/models/cooper-convertible-card.jpg",
+    "photo": {
+      "caption": "Silver Cooper S Convertible on a Palm Springs street, palms and stone wall, motion",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90543659",
+      "original": "https://content.presspage.com/uploads/3228/4705ba3c-e14d-4dab-b2c1-16fae577414a/P90543659_highRes_mini-cooper-s-conver.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4663
+    }
+  },
+  {
+    "id": "mini-aceman",
+    "brandId": "mini",
+    "slug": "aceman",
+    "name": "MINI Aceman",
+    "series": "Aceman",
+    "body": "suv",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Electric crossover, MINI spirit",
+      "ar": "كروس أوفر كهربائية بروح MINI"
+    },
+    "sourceUrl": "https://www.mini.co.uk/content/dam/MINI/marketDSM_GB/mini_co_uk/MINI_Aceman_Pricing_Performance_and_Technical_Data.pdf.asset.1764319307263.pdf",
+    "sourceMarket": "UK",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/aceman.jpg",
+    "gallery": [],
+    "variantIds": ["mini-aceman-e", "mini-aceman-se"],
+    "card": "/images/models/aceman-card.jpg",
+    "photo": {
+      "caption": "Blue Aceman SE on the Sydney harbour foreshore, Opera House and skyline behind",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90636879",
+      "original": "https://content.presspage.com/uploads/3242/c771198b-6549-4b09-92d8-6c982e8c9be8/P90636879_highRes_mini-aceman-se-05-20.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "mini-countryman",
+    "brandId": "mini",
+    "slug": "countryman",
+    "name": "MINI Countryman",
+    "series": "Countryman",
+    "body": "suv",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Room for the whole adventure",
+      "ar": "مساحة لكل المغامرة"
+    },
+    "sourceUrl": "https://www.mini.co.uk/en_GB/home/range/mini-countryman/technical-data.html",
+    "sourceMarket": "UK",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/countryman.jpg",
+    "gallery": [],
+    "variantIds": ["mini-countryman-c"],
+    "card": "/images/models/countryman-card.jpg",
+    "photo": {
+      "caption": "Green Countryman S ALL4 crossing a New York street between tall buildings",
+      "source": "BMW Group PressClub",
+      "page": "https://www.press.bmwgroup.com/global/photo/detail/P90609956",
+      "original": "https://content.presspage.com/uploads/3228/c132d367-ef17-4d5f-8059-67bf658dc64a/P90609956_highRes_the-mini-countryman-.jpg",
+      "licence": "BMW Group PressClub Legal Notice",
+      "licenceUrl": "https://newsroom.bmwgroup.com/global/legal-notice/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "rr-phantom",
+    "brandId": "rolls-royce",
+    "slug": "phantom",
+    "name": "Rolls-Royce Phantom",
+    "series": "Phantom",
+    "body": "saloon",
+    "isPerformance": false,
+    "tagline": {
+      "en": "The pinnacle of the marque",
+      "ar": "قمة العلامة"
+    },
+    "sourceUrl": "https://rolls-roycemotorcars-apac.com/pdf/Phantom.pdf",
+    "sourceMarket": "APAC",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/phantom.jpg",
+    "gallery": [],
+    "variantIds": ["rr-phantom-phantom", "rr-phantom-extended"],
+    "card": "/images/models/phantom-card.jpg",
+    "photo": {
+      "caption": "Dark blue Phantom on a gravel estate drive below a hillside village, stone walls and trees, no road markings",
+      "source": "Rolls-Royce Motor Cars Press Office",
+      "page": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/photo/detail/P90467424",
+      "original": "https://content.presspage.com/uploads/3244/4050b7ad-0a04-456b-9a83-01ed16203f3b/P90467424_highRes_world-s-media-share-.jpg",
+      "licence": "Rolls-Royce Motor Cars Legal Notices",
+      "licenceUrl": "https://newsroom.rolls-roycemotorcars.com/legal-notices/",
+      "aspect": 1.5625
+    }
+  },
+  {
+    "id": "rr-cullinan",
+    "brandId": "rolls-royce",
+    "slug": "cullinan",
+    "name": "Rolls-Royce Cullinan Series II",
+    "series": "Cullinan",
+    "body": "suv",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Luxury without limits",
+      "ar": "فخامة بلا حدود"
+    },
+    "sourceUrl": "https://rolls-roycemotorcars-apac.com/pdf/Cullinan.pdf",
+    "sourceMarket": "APAC",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/cullinan.jpg",
+    "gallery": [],
+    "variantIds": ["rr-cullinan-v12"],
+    "card": "/images/models/cullinan-card.jpg",
+    "photo": {
+      "caption": "Monteverde Cullinan on a gravel estate drive under an olive tree, wildflowers, dry-stone wall and pergola",
+      "source": "Rolls-Royce Motor Cars Press Office",
+      "page": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/photo/compilation/T0446707EN/rolls-royce-cullinan-series-ii-ibiza",
+      "original": "https://content.presspage.com/uploads/3244/6d5c23a9-c583-42be-be72-c8c43f164d6e/P90582042_highRes_rolls-royce-cullinan.jpg",
+      "licence": "Rolls-Royce Motor Cars Legal Notices",
+      "licenceUrl": "https://newsroom.rolls-roycemotorcars.com/legal-notices/",
+      "aspect": 1.4993
+    }
+  },
+  {
+    "id": "rr-spectre",
+    "brandId": "rolls-royce",
+    "slug": "spectre",
+    "name": "Rolls-Royce Spectre",
+    "series": "Spectre",
+    "body": "coupe",
+    "isPerformance": false,
+    "tagline": {
+      "en": "The first fully electric Rolls-Royce",
+      "ar": "أول رولز-رويس كهربائية بالكامل"
+    },
+    "sourceUrl": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-unveiled-the-marques-first-fully-electric-motor-car/",
+    "sourceMarket": "INTL",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/spectre.jpg",
+    "gallery": [],
+    "variantIds": ["rr-spectre-spectre"],
+    "card": "/images/models/spectre-card.jpg",
+    "photo": {
+      "caption": "Gold Spectre on a brick courtyard between the brick towers of a private estate, no road furniture",
+      "source": "Rolls-Royce Motor Cars Press Office",
+      "page": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/photo/detail/P90534829",
+      "original": "https://content.presspage.com/uploads/3244/d5b2aaa9-7c4e-4f38-9774-94c3b4b6ac28/P90534829_highRes_rolls-royce-spectre-.jpg",
+      "licence": "Rolls-Royce Motor Cars Legal Notices",
+      "licenceUrl": "https://newsroom.rolls-roycemotorcars.com/legal-notices/",
+      "aspect": 1.3333
+    }
+  },
+  {
+    "id": "rr-ghost",
+    "brandId": "rolls-royce",
+    "slug": "ghost",
+    "name": "Rolls-Royce Ghost",
+    "series": "Ghost",
+    "body": "saloon",
+    "isPerformance": false,
+    "tagline": {
+      "en": "Post-opulent, effortlessly agile",
+      "ar": "أناقة هادئة بخفة حركة"
+    },
+    "sourceUrl": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0438776EN/rolls-royce-ghost-a-symbol-of-endless-pure-expression",
+    "sourceMarket": "UK",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/ghost.jpg",
+    "gallery": [],
+    "variantIds": ["rr-ghost-v12"],
+    "card": "/images/models/ghost-card.jpg",
+    "photo": {
+      "caption": "Blue Ghost on a pale gravel forecourt in front of a modern stone villa, lawn, bougainvillea and a lemon tree",
+      "source": "Rolls-Royce Motor Cars Press Office",
+      "page": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/photo/detail/P90572204",
+      "original": "https://content.presspage.com/uploads/3244/49d0f0df-5307-4290-90ab-c451566cf0c6/P90572204_highRes_rolls-royce-ghost-se.jpg",
+      "licence": "Rolls-Royce Motor Cars Legal Notices",
+      "licenceUrl": "https://newsroom.rolls-roycemotorcars.com/legal-notices/",
+      "aspect": 1.3333
+    }
+  },
+  {
+    "id": "rr-black-badge-cullinan",
+    "brandId": "rolls-royce",
+    "slug": "black-badge-cullinan",
+    "name": "Rolls-Royce Black Badge Cullinan Series II",
+    "series": "Black Badge Cullinan",
+    "body": "suv",
+    "isPerformance": true,
+    "tagline": {
+      "en": "The darker, bolder Cullinan",
+      "ar": "كولينان بوجه أغمق وأجرأ"
+    },
+    "sourceUrl": "https://www.rolls-roycemotorcars.com/en_GB/showroom/black-badge-cullinan.html",
+    "sourceMarket": "UK",
+    "egyptAvailability": "unknown",
+    "hero": "/images/models/black-badge-cullinan.jpg",
+    "gallery": [],
+    "variantIds": ["rr-black-badge-cullinan-v12"],
+    "card": "/images/models/black-badge-cullinan-card.jpg",
+    "photo": {
+      "caption": "Black Badge Cullinan in Gunmetal on a gravel drive between stone walls, cypress and olive, sea beyond",
+      "source": "Rolls-Royce Motor Cars Press Office",
+      "page": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/photo/detail/P90581996",
+      "original": "https://content.presspage.com/uploads/3244/d8bf0640-097e-4d7d-8054-d58468d1edd1/P90581996_highRes_rolls-royce-black-ba.jpg",
+      "licence": "Rolls-Royce Motor Cars Legal Notices",
+      "licenceUrl": "https://newsroom.rolls-roycemotorcars.com/legal-notices/",
+      "aspect": 1.5004
+    }
+  }
+]

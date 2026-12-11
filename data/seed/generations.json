@@ -1,0 +1,1990 @@
+[
+  {
+    "id": "bmw-3-15-da1",
+    "brand": "bmw",
+    "model": "3/15",
+    "chassisCodes": ["DA1", "DA2", "DA3", "DA4"],
+    "yearStart": 1928,
+    "yearEnd": 1932,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-f-76-f76",
+    "brand": "bmw",
+    "model": "F 76",
+    "chassisCodes": ["F76"],
+    "yearStart": 1932,
+    "yearEnd": 1934,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-3-20-am1",
+    "brand": "bmw",
+    "model": "3/20",
+    "chassisCodes": ["AM1", "AM2", "AM3", "AM4"],
+    "yearStart": 1932,
+    "yearEnd": 1934,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-303-1933",
+    "brand": "bmw",
+    "model": "303",
+    "chassisCodes": [],
+    "yearStart": 1933,
+    "yearEnd": 1934,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-309-1934",
+    "brand": "bmw",
+    "model": "309",
+    "chassisCodes": [],
+    "yearStart": 1934,
+    "yearEnd": 1936,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-315-1934",
+    "brand": "bmw",
+    "model": "315",
+    "chassisCodes": [],
+    "yearStart": 1934,
+    "yearEnd": 1937,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-319-1935",
+    "brand": "bmw",
+    "model": "319",
+    "chassisCodes": [],
+    "yearStart": 1935,
+    "yearEnd": 1936,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-328-1936",
+    "brand": "bmw",
+    "model": "328",
+    "chassisCodes": [],
+    "yearStart": 1936,
+    "yearEnd": 1940,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-326-1936",
+    "brand": "bmw",
+    "model": "326",
+    "chassisCodes": [],
+    "yearStart": 1936,
+    "yearEnd": 1941,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-329-1937",
+    "brand": "bmw",
+    "model": "329",
+    "chassisCodes": [],
+    "yearStart": 1937,
+    "yearEnd": 1937,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-327-1937",
+    "brand": "bmw",
+    "model": "327",
+    "chassisCodes": [],
+    "yearStart": 1937,
+    "yearEnd": 1941,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-320-1937",
+    "brand": "bmw",
+    "model": "320",
+    "chassisCodes": [],
+    "yearStart": 1937,
+    "yearEnd": 1938,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-325-1937",
+    "brand": "bmw",
+    "model": "325",
+    "chassisCodes": [],
+    "yearStart": 1937,
+    "yearEnd": 1940,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-321-1938",
+    "brand": "bmw",
+    "model": "321",
+    "chassisCodes": [],
+    "yearStart": 1938,
+    "yearEnd": 1941,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-335-1939",
+    "brand": "bmw",
+    "model": "335",
+    "chassisCodes": [],
+    "yearStart": 1939,
+    "yearEnd": 1941,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-501-1952",
+    "brand": "bmw",
+    "model": "501",
+    "chassisCodes": [],
+    "yearStart": 1952,
+    "yearEnd": 1962,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-502-1954",
+    "brand": "bmw",
+    "model": "502",
+    "chassisCodes": [],
+    "yearStart": 1954,
+    "yearEnd": 1963,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-505-1955",
+    "brand": "bmw",
+    "model": "505",
+    "chassisCodes": [],
+    "yearStart": 1955,
+    "yearEnd": 1955,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-503-1956",
+    "brand": "bmw",
+    "model": "503",
+    "chassisCodes": [],
+    "yearStart": 1956,
+    "yearEnd": 1959,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-507-1956",
+    "brand": "bmw",
+    "model": "507",
+    "chassisCodes": [],
+    "yearStart": 1956,
+    "yearEnd": 1959,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-isetta-1955",
+    "brand": "bmw",
+    "model": "Isetta",
+    "chassisCodes": [],
+    "yearStart": 1955,
+    "yearEnd": 1962,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-600-1957",
+    "brand": "bmw",
+    "model": "600",
+    "chassisCodes": [],
+    "yearStart": 1957,
+    "yearEnd": 1959,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-700-1959",
+    "brand": "bmw",
+    "model": "700",
+    "chassisCodes": [],
+    "yearStart": 1959,
+    "yearEnd": 1965,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-3200-cs-1962",
+    "brand": "bmw",
+    "model": "3200 CS",
+    "chassisCodes": [],
+    "yearStart": 1962,
+    "yearEnd": 1965,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-new-class-115",
+    "brand": "bmw",
+    "model": "New Class",
+    "chassisCodes": ["115", "116", "118", "121"],
+    "yearStart": 1962,
+    "yearEnd": 1972,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-2000-c-cs-1965",
+    "brand": "bmw",
+    "model": "2000 C/CS",
+    "chassisCodes": [],
+    "yearStart": 1965,
+    "yearEnd": 1969,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://www.bmwgroup-classic.com/en/models/bmw-classics.html",
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles"
+    ]
+  },
+  {
+    "id": "bmw-02-series-e10",
+    "brand": "bmw",
+    "model": "02 Series",
+    "chassisCodes": ["E10"],
+    "yearStart": 1966,
+    "yearEnd": 1977,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-new-six-e3",
+    "brand": "bmw",
+    "model": "New Six",
+    "chassisCodes": ["E3"],
+    "yearStart": 1968,
+    "yearEnd": 1977,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-new-six-coupe-e9",
+    "brand": "bmw",
+    "model": "New Six Coupe",
+    "chassisCodes": ["E9"],
+    "yearStart": 1968,
+    "yearEnd": 1975,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-e81",
+    "brand": "bmw",
+    "model": "1 Series",
+    "chassisCodes": ["E81", "E82", "E87", "E88"],
+    "yearStart": 2004,
+    "yearEnd": 2013,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-f20",
+    "brand": "bmw",
+    "model": "1 Series",
+    "chassisCodes": ["F20", "F21"],
+    "yearStart": 2011,
+    "yearEnd": 2019,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-f52",
+    "brand": "bmw",
+    "model": "1 Series",
+    "chassisCodes": ["F52"],
+    "yearStart": 2017,
+    "yearEnd": 2023,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-f40",
+    "brand": "bmw",
+    "model": "1 Series",
+    "chassisCodes": ["F40"],
+    "yearStart": 2019,
+    "yearEnd": 2024,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-f70",
+    "brand": "bmw",
+    "model": "1 Series",
+    "chassisCodes": ["F70"],
+    "yearStart": 2024,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-f22",
+    "brand": "bmw",
+    "model": "2 Series",
+    "chassisCodes": ["F22", "F23"],
+    "yearStart": 2013,
+    "yearEnd": 2021,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-g42",
+    "brand": "bmw",
+    "model": "2 Series",
+    "chassisCodes": ["G42"],
+    "yearStart": 2021,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-gran-coupe-f44",
+    "brand": "bmw",
+    "model": "2 Series Gran Coupe",
+    "chassisCodes": ["F44"],
+    "yearStart": 2019,
+    "yearEnd": 2024,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-gran-coupe-f74",
+    "brand": "bmw",
+    "model": "2 Series Gran Coupe",
+    "chassisCodes": ["F74", "F78"],
+    "yearStart": 2024,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-active-tourer-f45",
+    "brand": "bmw",
+    "model": "2 Series Active Tourer",
+    "chassisCodes": ["F45"],
+    "yearStart": 2014,
+    "yearEnd": 2021,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-active-tourer-u06",
+    "brand": "bmw",
+    "model": "2 Series Active Tourer",
+    "chassisCodes": ["U06"],
+    "yearStart": 2021,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-2-series-gran-tourer-f46",
+    "brand": "bmw",
+    "model": "2 Series Gran Tourer",
+    "chassisCodes": ["F46"],
+    "yearStart": 2015,
+    "yearEnd": 2022,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-e21",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["E21"],
+    "yearStart": 1975,
+    "yearEnd": 1983,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-e30",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["E30"],
+    "yearStart": 1982,
+    "yearEnd": 1994,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-e36",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["E36"],
+    "yearStart": 1990,
+    "yearEnd": 2000,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-e46",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["E46"],
+    "yearStart": 1998,
+    "yearEnd": 2006,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-e90",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["E90", "E91", "E92", "E93"],
+    "yearStart": 2005,
+    "yearEnd": 2013,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-f30",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["F30", "F31", "F34", "F35"],
+    "yearStart": 2011,
+    "yearEnd": 2020,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-3-series-g20",
+    "brand": "bmw",
+    "model": "3 Series",
+    "chassisCodes": ["G20", "G21", "G28"],
+    "yearStart": 2018,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-4-series-f32",
+    "brand": "bmw",
+    "model": "4 Series",
+    "chassisCodes": ["F32", "F33", "F36"],
+    "yearStart": 2013,
+    "yearEnd": 2021,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-4-series-g22",
+    "brand": "bmw",
+    "model": "4 Series",
+    "chassisCodes": ["G22", "G23", "G26"],
+    "yearStart": 2020,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-e12",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["E12"],
+    "yearStart": 1972,
+    "yearEnd": 1981,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-e28",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["E28"],
+    "yearStart": 1981,
+    "yearEnd": 1988,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-e34",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["E34"],
+    "yearStart": 1987,
+    "yearEnd": 1996,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-e39",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["E39"],
+    "yearStart": 1995,
+    "yearEnd": 2004,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-e60",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["E60", "E61"],
+    "yearStart": 2003,
+    "yearEnd": 2010,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-f10",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["F10", "F11", "F18"],
+    "yearStart": 2010,
+    "yearEnd": 2017,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-gt-f07",
+    "brand": "bmw",
+    "model": "5 Series GT",
+    "chassisCodes": ["F07"],
+    "yearStart": 2009,
+    "yearEnd": 2017,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-g30",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["G30", "G31", "G38"],
+    "yearStart": 2016,
+    "yearEnd": 2024,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-5-series-g60",
+    "brand": "bmw",
+    "model": "5 Series",
+    "chassisCodes": ["G60", "G61", "G68"],
+    "yearStart": 2023,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-6-series-e24",
+    "brand": "bmw",
+    "model": "6 Series",
+    "chassisCodes": ["E24"],
+    "yearStart": 1976,
+    "yearEnd": 1989,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-6-series-e63",
+    "brand": "bmw",
+    "model": "6 Series",
+    "chassisCodes": ["E63", "E64"],
+    "yearStart": 2003,
+    "yearEnd": 2010,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-6-series-f06",
+    "brand": "bmw",
+    "model": "6 Series",
+    "chassisCodes": ["F06", "F12", "F13"],
+    "yearStart": 2011,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-6-series-gt-g32",
+    "brand": "bmw",
+    "model": "6 Series GT",
+    "chassisCodes": ["G32"],
+    "yearStart": 2017,
+    "yearEnd": 2023,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-e23",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["E23"],
+    "yearStart": 1977,
+    "yearEnd": 1987,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-e32",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["E32"],
+    "yearStart": 1986,
+    "yearEnd": 1994,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-e38",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["E38"],
+    "yearStart": 1994,
+    "yearEnd": 2001,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-e65",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["E65", "E66", "E67", "E68"],
+    "yearStart": 2001,
+    "yearEnd": 2008,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-f01",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["F01", "F02", "F03", "F04"],
+    "yearStart": 2008,
+    "yearEnd": 2015,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-g11",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["G11", "G12"],
+    "yearStart": 2015,
+    "yearEnd": 2022,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-7-series-g70",
+    "brand": "bmw",
+    "model": "7 Series",
+    "chassisCodes": ["G70"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-8-series-e31",
+    "brand": "bmw",
+    "model": "8 Series",
+    "chassisCodes": ["E31"],
+    "yearStart": 1989,
+    "yearEnd": 1999,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-8-series-g14",
+    "brand": "bmw",
+    "model": "8 Series",
+    "chassisCodes": ["G14", "G15", "G16"],
+    "yearStart": 2018,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x1-e84",
+    "brand": "bmw",
+    "model": "X1",
+    "chassisCodes": ["E84"],
+    "yearStart": 2009,
+    "yearEnd": 2015,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x1-f48",
+    "brand": "bmw",
+    "model": "X1",
+    "chassisCodes": ["F48", "F49"],
+    "yearStart": 2015,
+    "yearEnd": 2022,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x1-u11",
+    "brand": "bmw",
+    "model": "X1",
+    "chassisCodes": ["U11", "U12"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x2-f39",
+    "brand": "bmw",
+    "model": "X2",
+    "chassisCodes": ["F39"],
+    "yearStart": 2017,
+    "yearEnd": 2023,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x2-u10",
+    "brand": "bmw",
+    "model": "X2",
+    "chassisCodes": ["U10"],
+    "yearStart": 2023,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x3-e83",
+    "brand": "bmw",
+    "model": "X3",
+    "chassisCodes": ["E83"],
+    "yearStart": 2003,
+    "yearEnd": 2010,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x3-f25",
+    "brand": "bmw",
+    "model": "X3",
+    "chassisCodes": ["F25"],
+    "yearStart": 2010,
+    "yearEnd": 2017,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x3-g01",
+    "brand": "bmw",
+    "model": "X3",
+    "chassisCodes": ["G01", "G08"],
+    "yearStart": 2017,
+    "yearEnd": 2024,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x3-g45",
+    "brand": "bmw",
+    "model": "X3",
+    "chassisCodes": ["G45", "G48"],
+    "yearStart": 2024,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x4-f26",
+    "brand": "bmw",
+    "model": "X4",
+    "chassisCodes": ["F26"],
+    "yearStart": 2014,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x4-g02",
+    "brand": "bmw",
+    "model": "X4",
+    "chassisCodes": ["G02"],
+    "yearStart": 2018,
+    "yearEnd": 2025,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-e53",
+    "brand": "bmw",
+    "model": "X5",
+    "chassisCodes": ["E53"],
+    "yearStart": 1999,
+    "yearEnd": 2006,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-e70",
+    "brand": "bmw",
+    "model": "X5",
+    "chassisCodes": ["E70"],
+    "yearStart": 2006,
+    "yearEnd": 2013,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-f15",
+    "brand": "bmw",
+    "model": "X5",
+    "chassisCodes": ["F15"],
+    "yearStart": 2013,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-g05",
+    "brand": "bmw",
+    "model": "X5",
+    "chassisCodes": ["G05", "G18"],
+    "yearStart": 2018,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-e71",
+    "brand": "bmw",
+    "model": "X6",
+    "chassisCodes": ["E71", "E72"],
+    "yearStart": 2008,
+    "yearEnd": 2014,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-f16",
+    "brand": "bmw",
+    "model": "X6",
+    "chassisCodes": ["F16"],
+    "yearStart": 2014,
+    "yearEnd": 2019,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-g06",
+    "brand": "bmw",
+    "model": "X6",
+    "chassisCodes": ["G06"],
+    "yearStart": 2019,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x7-g07",
+    "brand": "bmw",
+    "model": "X7",
+    "chassisCodes": ["G07"],
+    "yearStart": 2018,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-xm-g09",
+    "brand": "bmw",
+    "model": "XM",
+    "chassisCodes": ["G09"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z1-1989",
+    "brand": "bmw",
+    "model": "Z1",
+    "chassisCodes": [],
+    "yearStart": 1989,
+    "yearEnd": 1991,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z3-e36-7",
+    "brand": "bmw",
+    "model": "Z3",
+    "chassisCodes": ["E36/7", "E36/8"],
+    "yearStart": 1995,
+    "yearEnd": 2002,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z4-e85",
+    "brand": "bmw",
+    "model": "Z4",
+    "chassisCodes": ["E85", "E86"],
+    "yearStart": 2002,
+    "yearEnd": 2008,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z4-e89",
+    "brand": "bmw",
+    "model": "Z4",
+    "chassisCodes": ["E89"],
+    "yearStart": 2009,
+    "yearEnd": 2016,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z4-g29",
+    "brand": "bmw",
+    "model": "Z4",
+    "chassisCodes": ["G29"],
+    "yearStart": 2018,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z8-e52",
+    "brand": "bmw",
+    "model": "Z8",
+    "chassisCodes": ["E52"],
+    "yearStart": 2000,
+    "yearEnd": 2003,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i3-i01",
+    "brand": "bmw",
+    "model": "i3",
+    "chassisCodes": ["I01"],
+    "yearStart": 2013,
+    "yearEnd": 2022,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i3-g28",
+    "brand": "bmw",
+    "model": "i3",
+    "chassisCodes": ["G28"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i4-g26",
+    "brand": "bmw",
+    "model": "i4",
+    "chassisCodes": ["G26"],
+    "yearStart": 2021,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i5-g60",
+    "brand": "bmw",
+    "model": "i5",
+    "chassisCodes": ["G60", "G61", "G68"],
+    "yearStart": 2023,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i7-g70",
+    "brand": "bmw",
+    "model": "i7",
+    "chassisCodes": ["G70"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-i8-i12",
+    "brand": "bmw",
+    "model": "i8",
+    "chassisCodes": ["I12", "I15"],
+    "yearStart": 2014,
+    "yearEnd": 2020,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-ix-i20",
+    "brand": "bmw",
+    "model": "iX",
+    "chassisCodes": ["I20"],
+    "yearStart": 2021,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-ix1-u11",
+    "brand": "bmw",
+    "model": "iX1",
+    "chassisCodes": ["U11", "U12"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-ix2-u10",
+    "brand": "bmw",
+    "model": "iX2",
+    "chassisCodes": ["U10"],
+    "yearStart": 2023,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-ix3-g08",
+    "brand": "bmw",
+    "model": "iX3",
+    "chassisCodes": ["G08"],
+    "yearStart": 2020,
+    "yearEnd": 2025,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-ix3-na5",
+    "brand": "bmw",
+    "model": "iX3",
+    "chassisCodes": ["NA5", "NA6"],
+    "yearStart": 2025,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m1-e26",
+    "brand": "bmw",
+    "model": "M1",
+    "chassisCodes": ["E26"],
+    "yearStart": 1978,
+    "yearEnd": 1981,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-1-series-m-e82",
+    "brand": "bmw",
+    "model": "1 Series M",
+    "chassisCodes": ["E82"],
+    "yearStart": 2011,
+    "yearEnd": 2012,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m2-f87",
+    "brand": "bmw",
+    "model": "M2",
+    "chassisCodes": ["F87"],
+    "yearStart": 2015,
+    "yearEnd": 2021,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m2-g87",
+    "brand": "bmw",
+    "model": "M2",
+    "chassisCodes": ["G87"],
+    "yearStart": 2022,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-e30",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["E30"],
+    "yearStart": 1986,
+    "yearEnd": 1991,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-e36",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["E36"],
+    "yearStart": 1992,
+    "yearEnd": 1999,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-e46",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["E46"],
+    "yearStart": 2000,
+    "yearEnd": 2006,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-e90",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["E90", "E92", "E93"],
+    "yearStart": 2007,
+    "yearEnd": 2013,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-f80",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["F80"],
+    "yearStart": 2014,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m3-g80",
+    "brand": "bmw",
+    "model": "M3",
+    "chassisCodes": ["G80", "G81"],
+    "yearStart": 2020,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m4-f82",
+    "brand": "bmw",
+    "model": "M4",
+    "chassisCodes": ["F82", "F83"],
+    "yearStart": 2014,
+    "yearEnd": 2020,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m4-g82",
+    "brand": "bmw",
+    "model": "M4",
+    "chassisCodes": ["G82", "G83"],
+    "yearStart": 2020,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-e28",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["E28"],
+    "yearStart": 1984,
+    "yearEnd": 1988,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-e34",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["E34"],
+    "yearStart": 1988,
+    "yearEnd": 1995,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-e39",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["E39"],
+    "yearStart": 1998,
+    "yearEnd": 2003,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-e60",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["E60", "E61"],
+    "yearStart": 2005,
+    "yearEnd": 2010,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-f10",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["F10"],
+    "yearStart": 2011,
+    "yearEnd": 2016,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-f90",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["F90"],
+    "yearStart": 2017,
+    "yearEnd": 2023,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m5-g90",
+    "brand": "bmw",
+    "model": "M5",
+    "chassisCodes": ["G90", "G99"],
+    "yearStart": 2024,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m6-e24",
+    "brand": "bmw",
+    "model": "M6",
+    "chassisCodes": ["E24"],
+    "yearStart": 1983,
+    "yearEnd": 1989,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m6-e63",
+    "brand": "bmw",
+    "model": "M6",
+    "chassisCodes": ["E63", "E64"],
+    "yearStart": 2005,
+    "yearEnd": 2010,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m6-f06",
+    "brand": "bmw",
+    "model": "M6",
+    "chassisCodes": ["F06", "F12", "F13"],
+    "yearStart": 2012,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-m8-f91",
+    "brand": "bmw",
+    "model": "M8",
+    "chassisCodes": ["F91", "F92", "F93"],
+    "yearStart": 2019,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x3-m-f97",
+    "brand": "bmw",
+    "model": "X3 M",
+    "chassisCodes": ["F97"],
+    "yearStart": 2019,
+    "yearEnd": 2024,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x4-m-f98",
+    "brand": "bmw",
+    "model": "X4 M",
+    "chassisCodes": ["F98"],
+    "yearStart": 2019,
+    "yearEnd": 2025,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-m-e70",
+    "brand": "bmw",
+    "model": "X5 M",
+    "chassisCodes": ["E70"],
+    "yearStart": 2009,
+    "yearEnd": 2013,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-m-f85",
+    "brand": "bmw",
+    "model": "X5 M",
+    "chassisCodes": ["F85"],
+    "yearStart": 2014,
+    "yearEnd": 2018,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x5-m-f95",
+    "brand": "bmw",
+    "model": "X5 M",
+    "chassisCodes": ["F95"],
+    "yearStart": 2019,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-m-e71",
+    "brand": "bmw",
+    "model": "X6 M",
+    "chassisCodes": ["E71"],
+    "yearStart": 2009,
+    "yearEnd": 2014,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-m-f86",
+    "brand": "bmw",
+    "model": "X6 M",
+    "chassisCodes": ["F86"],
+    "yearStart": 2014,
+    "yearEnd": 2019,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-x6-m-f96",
+    "brand": "bmw",
+    "model": "X6 M",
+    "chassisCodes": ["F96"],
+    "yearStart": 2019,
+    "yearEnd": null,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z3-m-e36-7",
+    "brand": "bmw",
+    "model": "Z3 M",
+    "chassisCodes": ["E36/7", "E36/8"],
+    "yearStart": 1997,
+    "yearEnd": 2002,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  },
+  {
+    "id": "bmw-z4-m-e85",
+    "brand": "bmw",
+    "model": "Z4 M",
+    "chassisCodes": ["E85", "E86"],
+    "yearStart": 2006,
+    "yearEnd": 2008,
+    "yearPrecision": "approximate generation-wide; not body or market specific",
+    "reviewStatus": "reference-index-needs-verification",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_BMW_vehicles",
+      "https://www.bmwblog.com/bmw-chassis-codes/"
+    ]
+  }
+]

@@ -1,0 +1,636 @@
+{
+  "baseURL": "http://127.0.0.1:3443",
+  "chromiumVersion": "158.0.8127.37",
+  "viewport": {
+    "width": 390,
+    "height": 900
+  },
+  "methodology": "Cold browser context per sample, no artificial throttling, page load plus 1000 ms before snapshot, one theme toggle after snapshot. Event timing is a lab proxy, not field INP.",
+  "routes": [
+    {
+      "path": "/en",
+      "samples": [
+        {
+          "httpStatus": 200,
+          "ttfbMs": 229,
+          "domContentLoadedMs": 330.20000000298023,
+          "lcp": null,
+          "cls": 0,
+          "requestCount": 18,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 172789,
+              "encodedBodyBytes": 170089,
+              "decodedBodyBytes": 553903
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 7,
+              "transferBytes": 673835,
+              "encodedBodyBytes": 671735,
+              "decodedBodyBytes": 671807
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 0,
+              "transferBytes": 0,
+              "encodedBodyBytes": 0,
+              "decodedBodyBytes": 0
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 28.199999999254942,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 72,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 114.30000000074506,
+          "domContentLoadedMs": 527.1000000014901,
+          "lcp": {
+            "startTime": 1316,
+            "element": "IMG",
+            "image": "/images/home/hero-room-16x10.jpg"
+          },
+          "cls": 0,
+          "requestCount": 25,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 172789,
+              "encodedBodyBytes": 170089,
+              "decodedBodyBytes": 553903
+            },
+            "css": {
+              "count": 2,
+              "transferBytes": 17160,
+              "encodedBodyBytes": 16560,
+              "decodedBodyBytes": 88039
+            },
+            "image": {
+              "count": 7,
+              "transferBytes": 673835,
+              "encodedBodyBytes": 671735,
+              "decodedBodyBytes": 671807
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 6,
+              "transferBytes": 7029,
+              "encodedBodyBytes": 5229,
+              "decodedBodyBytes": 15582
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 29.100000001490116,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": null,
+            "recordedInteractions": 0
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 91.79999999701977,
+          "domContentLoadedMs": 207.09999999776483,
+          "lcp": null,
+          "cls": 0,
+          "requestCount": 25,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 172789,
+              "encodedBodyBytes": 170089,
+              "decodedBodyBytes": 553903
+            },
+            "css": {
+              "count": 2,
+              "transferBytes": 17160,
+              "encodedBodyBytes": 16560,
+              "decodedBodyBytes": 88039
+            },
+            "image": {
+              "count": 7,
+              "transferBytes": 673835,
+              "encodedBodyBytes": 671735,
+              "decodedBodyBytes": 671807
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 6,
+              "transferBytes": 7295,
+              "encodedBodyBytes": 5495,
+              "decodedBodyBytes": 16530
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 42.399999998509884,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 88,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        }
+      ]
+    },
+    {
+      "path": "/ar/cars",
+      "samples": [
+        {
+          "httpStatus": 200,
+          "ttfbMs": 283,
+          "domContentLoadedMs": 918.6999999992549,
+          "lcp": {
+            "startTime": 1716,
+            "element": "IMG",
+            "image": "/images/home/hero-room-16x10.jpg"
+          },
+          "cls": 0,
+          "requestCount": 18,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 174702,
+              "encodedBodyBytes": 172002,
+              "decodedBodyBytes": 559877
+            },
+            "css": {
+              "count": 3,
+              "transferBytes": 19644,
+              "encodedBodyBytes": 18744,
+              "decodedBodyBytes": 95869
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 239298,
+              "encodedBodyBytes": 238698,
+              "decodedBodyBytes": 238770
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 3,
+              "transferBytes": 1619,
+              "encodedBodyBytes": 719,
+              "decodedBodyBytes": 1226
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 38.80000000074506,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 72,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 318.6000000014901,
+          "domContentLoadedMs": 1184.5,
+          "lcp": {
+            "startTime": 1788,
+            "element": "IMG",
+            "image": "/images/home/hero-room-16x10.jpg"
+          },
+          "cls": 0,
+          "requestCount": 21,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 174702,
+              "encodedBodyBytes": 172002,
+              "decodedBodyBytes": 559877
+            },
+            "css": {
+              "count": 3,
+              "transferBytes": 19644,
+              "encodedBodyBytes": 18744,
+              "decodedBodyBytes": 95869
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 239298,
+              "encodedBodyBytes": 238698,
+              "decodedBodyBytes": 238770
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 6,
+              "transferBytes": 6901,
+              "encodedBodyBytes": 5101,
+              "decodedBodyBytes": 13820
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 49.69999999925494,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 80,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 109.59999999776483,
+          "domContentLoadedMs": 841.6999999992549,
+          "lcp": {
+            "startTime": 1208,
+            "element": "IMG",
+            "image": "/images/home/hero-room-16x10.jpg"
+          },
+          "cls": 0,
+          "requestCount": 21,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 174702,
+              "encodedBodyBytes": 172002,
+              "decodedBodyBytes": 559877
+            },
+            "css": {
+              "count": 3,
+              "transferBytes": 19644,
+              "encodedBodyBytes": 18744,
+              "decodedBodyBytes": 95869
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 239298,
+              "encodedBodyBytes": 238698,
+              "decodedBodyBytes": 238770
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 6,
+              "transferBytes": 6903,
+              "encodedBodyBytes": 5103,
+              "decodedBodyBytes": 13820
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 38.29999999701977,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 80,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        }
+      ]
+    },
+    {
+      "path": "/en/configure/bmw/3-series",
+      "samples": [
+        {
+          "httpStatus": 200,
+          "ttfbMs": 354.0999999977648,
+          "domContentLoadedMs": 848.6999999992549,
+          "lcp": {
+            "startTime": 1412,
+            "element": "IMG",
+            "image": "/images/models/3-series-stage.jpg"
+          },
+          "cls": 0,
+          "requestCount": 15,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 176070,
+              "encodedBodyBytes": 173370,
+              "decodedBodyBytes": 563971
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 319539,
+              "encodedBodyBytes": 318939,
+              "decodedBodyBytes": 319011
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 1927,
+              "encodedBodyBytes": 1327,
+              "decodedBodyBytes": 3433
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 19.800000000745058,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 48,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 79.39999999850988,
+          "domContentLoadedMs": 458.5999999977648,
+          "lcp": {
+            "startTime": 736,
+            "element": "IMG",
+            "image": "/images/models/3-series-stage.jpg"
+          },
+          "cls": 0,
+          "requestCount": 15,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 176070,
+              "encodedBodyBytes": 173370,
+              "decodedBodyBytes": 563971
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 319539,
+              "encodedBodyBytes": 318939,
+              "decodedBodyBytes": 319011
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 1928,
+              "encodedBodyBytes": 1328,
+              "decodedBodyBytes": 3433
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 18.5,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 56,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 91.19999999925494,
+          "domContentLoadedMs": 685.2999999970198,
+          "lcp": {
+            "startTime": 1072,
+            "element": "IMG",
+            "image": "/images/models/3-series-stage.jpg"
+          },
+          "cls": 0,
+          "requestCount": 15,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 176070,
+              "encodedBodyBytes": 173370,
+              "decodedBodyBytes": 563971
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 2,
+              "transferBytes": 319539,
+              "encodedBodyBytes": 318939,
+              "decodedBodyBytes": 319011
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 1928,
+              "encodedBodyBytes": 1328,
+              "decodedBodyBytes": 3433
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 18.399999998509884,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 64,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        }
+      ]
+    },
+    {
+      "path": "/ar/finance",
+      "samples": [
+        {
+          "httpStatus": 200,
+          "ttfbMs": 158.19999999925494,
+          "domContentLoadedMs": 728.9000000022352,
+          "lcp": {
+            "startTime": 1024,
+            "element": "DIV",
+            "image": null
+          },
+          "cls": 0,
+          "requestCount": 14,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 173912,
+              "encodedBodyBytes": 171212,
+              "decodedBodyBytes": 557570
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 1,
+              "transferBytes": 534,
+              "encodedBodyBytes": 234,
+              "decodedBodyBytes": 306
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 2046,
+              "encodedBodyBytes": 1446,
+              "decodedBodyBytes": 3744
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 21.200000002980232,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 56,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 64.30000000074506,
+          "domContentLoadedMs": 433.6000000014901,
+          "lcp": {
+            "startTime": 700,
+            "element": "DIV",
+            "image": null
+          },
+          "cls": 0,
+          "requestCount": 14,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 173912,
+              "encodedBodyBytes": 171212,
+              "decodedBodyBytes": 557570
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 1,
+              "transferBytes": 534,
+              "encodedBodyBytes": 234,
+              "decodedBodyBytes": 306
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 2047,
+              "encodedBodyBytes": 1447,
+              "decodedBodyBytes": 3744
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 20.899999998509884,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 48,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        },
+        {
+          "httpStatus": 200,
+          "ttfbMs": 72.5,
+          "domContentLoadedMs": 137,
+          "lcp": {
+            "startTime": 692,
+            "element": "DIV",
+            "image": null
+          },
+          "cls": 0,
+          "requestCount": 14,
+          "resources": {
+            "script": {
+              "count": 9,
+              "transferBytes": 173912,
+              "encodedBodyBytes": 171212,
+              "decodedBodyBytes": 557570
+            },
+            "css": {
+              "count": 1,
+              "transferBytes": 15014,
+              "encodedBodyBytes": 14714,
+              "decodedBodyBytes": 81280
+            },
+            "image": {
+              "count": 1,
+              "transferBytes": 534,
+              "encodedBodyBytes": 234,
+              "decodedBodyBytes": 306
+            },
+            "font": {
+              "count": 1,
+              "transferBytes": 90404,
+              "encodedBodyBytes": 90104,
+              "decodedBodyBytes": 90104
+            },
+            "other": {
+              "count": 2,
+              "transferBytes": 2045,
+              "encodedBodyBytes": 1445,
+              "decodedBodyBytes": 3744
+            }
+          },
+          "interaction": {
+            "themeClickToNextFrameMs": 20.600000001490116,
+            "eventTimingSupported": true,
+            "longestRecordedInteractionMs": 48,
+            "recordedInteractions": 1
+          },
+          "failures": []
+        }
+      ]
+    }
+  ],
+  "localBuildId": "YYkjHa_ffqZJuX4UtOXmX"
+}

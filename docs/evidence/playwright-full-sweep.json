@@ -1,0 +1,5011 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\playwright.config.ts",
+    "rootDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/USER/Downloads/pharos-motors-source-2026-12-06-e91dba4/pharos-motors/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "",
+        "testDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests",
+        "snapshotDir": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3437",
+          "channel": "chrome",
+          "launchOptions": {
+            "ignoreDefaultArgs": [
+              "--hide-scrollbars"
+            ]
+          },
+          "reducedMotion": "reduce",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "checkout.spec.ts",
+      "file": "checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "checkout offers a way to start a build before showing the simulation form",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6696,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:21.311Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "25ab1bfc84c57e3e3a45-d27d0d14d7713a384eaf",
+          "file": "checkout.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "checkout prices the saved build and completes its validation and demo entirely in the page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 12893,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:21.251Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "25ab1bfc84c57e3e3a45-5f47483ceff1390eb487",
+          "file": "checkout.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "comparison.spec.ts",
+      "file": "comparison.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "compare three models, switch languages, reload, remove and clear",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 13677,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:21.343Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "134bf4c0330291c58d86-1d707f559c5103cfe88f",
+          "file": "comparison.spec.ts",
+          "line": 13,
+          "column": 1
+        },
+        {
+          "title": "saved comparison matches equivalent options across trims and marks changed options",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 10648,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:21.281Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "134bf4c0330291c58d86-ac3c9218f3a088919e12",
+          "file": "comparison.spec.ts",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "favourites carry the chosen trim and persist across pages, reload and locale",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5977,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:31.269Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "134bf4c0330291c58d86-84aa79b8cca4ffa7b86c",
+          "file": "comparison.spec.ts",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "configurator.spec.ts",
+      "file": "configurator.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "trim and selections survive price updates, history, reload and both language switches",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 6321,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:35.188Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a7ae57cb23f051584a21-24ec35da1db3772fce4d",
+          "file": "configurator.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "saving, resuming, editing and resetting a build keep its real total",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9478,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:37.384Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a7ae57cb23f051584a21-2e0bc6986f972b622b10",
+          "file": "configurator.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "legacy links preserve the active trim and repair invalid option IDs without charging for them",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3094,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:37.446Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a7ae57cb23f051584a21-8b6d6789cd3d2761d2fb",
+          "file": "configurator.spec.ts",
+          "line": 115,
+          "column": 1
+        },
+        {
+          "title": "Phantom shows matching captions for prepared renders and fixed reference photos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4481,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:38.269Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a7ae57cb23f051584a21-ae05a9343e0286fa456e",
+          "file": "configurator.spec.ts",
+          "line": 143,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "remediation.spec.ts",
+      "file": "remediation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "catalogue query, view, language, global price order, and reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8504,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:41.325Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-3bc629ceb93230680b5b",
+          "file": "remediation.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "Arabic and variant searches and keyboard access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 8048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:41.869Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-5d55c6b804a2b994b740",
+          "file": "remediation.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "finance preserves model, deposit, term and hash through the mobile language switch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6527,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:43.167Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-8e05848bd5787b723fa1",
+          "file": "remediation.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "test-drive summary, validation, reload, and local-only record",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5353,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:47.610Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-fb0fdab869a39f6a3011",
+          "file": "remediation.spec.ts",
+          "line": 86,
+          "column": 1
+        },
+        {
+          "title": "theme, currency, and an honest WhatsApp disclosure",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6377,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:49.794Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-f662e54f61c56cfce0cc",
+          "file": "remediation.spec.ts",
+          "line": 116,
+          "column": 1
+        },
+        {
+          "title": "narrow screenshot and accessibility cars-ar-320",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8138,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:49.887Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-94c3ad6821586d807bea",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "narrow screenshot and accessibility home-en-320",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "failed",
+                  "duration": 9544,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"bmw\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"rolls-royce\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"bmw\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"rolls-royce\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts:139:109",
+                    "location": {
+                      "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                      "column": 109,
+                      "line": 139
+                    },
+                    "snippet": " \u001b[90m 137 |\u001b[39m       \u001b[33m.\u001b[39manalyze()\u001b[33m;\u001b[39m\n \u001b[90m 138 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m\"axe\"\u001b[39m\u001b[33m,\u001b[39m { body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(results\u001b[33m.\u001b[39mviolations)\u001b[33m,\u001b[39m contentType\u001b[33m:\u001b[39m \u001b[32m\"application/json\"\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m     expect(results\u001b[33m.\u001b[39mviolations\u001b[33m.\u001b[39mmap(({ id\u001b[33m,\u001b[39m nodes }) \u001b[33m=>\u001b[39m ({ id\u001b[33m,\u001b[39m targets\u001b[33m:\u001b[39m nodes\u001b[33m.\u001b[39mmap(({ target }) \u001b[33m=>\u001b[39m target) })))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m }\n \u001b[90m 142 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                        "column": 109,
+                        "line": 139
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 13\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"bmw\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"rolls-royce\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  137 |       .analyze();\n  138 |     await testInfo.attach(\"axe\", { body: JSON.stringify(results.violations), contentType: \"application/json\" });\n> 139 |     expect(results.violations.map(({ id, nodes }) => ({ id, targets: nodes.map(({ target }) => target) }))).toEqual([]);\n      |                                                                                                             ^\n  140 |   });\n  141 | }\n  142 |\n    at C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts:139:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:50.018Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W3siaWQiOiJjb2xvci1jb250cmFzdCIsImltcGFjdCI6InNlcmlvdXMiLCJ0YWdzIjpbImNhdC5jb2xvciIsIndjYWcyYWEiLCJ3Y2FnMTQzIiwiVFR2NSIsIlRUMTMuYyIsIkVOLTMwMS01NDkiLCJFTi05LjEuNC4zIiwiQUNUIiwiUkdBQXY0IiwiUkdBQS0zLjIuMSJdLCJkZXNjcmlwdGlvbiI6IkVuc3VyZSB0aGUgY29udHJhc3QgYmV0d2VlbiBmb3JlZ3JvdW5kIGFuZCBiYWNrZ3JvdW5kIGNvbG9ycyBtZWV0cyBXQ0FHIDIgQUEgbWluaW11bSBjb250cmFzdCByYXRpbyB0aHJlc2hvbGRzIiwiaGVscCI6IkVsZW1lbnRzIG11c3QgbWVldCBtaW5pbXVtIGNvbG9yIGNvbnRyYXN0IHJhdGlvIHRocmVzaG9sZHMiLCJoZWxwVXJsIjoiaHR0cHM6Ly9kZXF1ZXVuaXZlcnNpdHkuY29tL3J1bGVzL2F4ZS80LjE0L2NvbG9yLWNvbnRyYXN0P2FwcGxpY2F0aW9uPXBsYXl3cmlnaHQiLCJub2RlcyI6W3siYW55IjpbeyJpZCI6ImNvbG9yLWNvbnRyYXN0IiwiZGF0YSI6eyJmZ0NvbG9yIjoiI2RmZTVmZiIsImJnQ29sb3IiOiIjMmE1MmZmIiwiY29udHJhc3RSYXRpbyI6NC40NywiZm9udFNpemUiOiI3LjlwdCAoMTAuNXB4KSIsImZvbnRXZWlnaHQiOiJib2xkIiwibWVzc2FnZUtleSI6bnVsbCwiZXhwZWN0ZWRDb250cmFzdFJhdGlvIjoiNC41OjEifSwicmVsYXRlZE5vZGVzIjpbeyJodG1sIjoiPGRpdiBjbGFzcz1cImNlbGxcIiBkYXRhLW1hcnF1ZT1cImJtd1wiIHN0eWxlPVwiYmFja2dyb3VuZDp2YXIoLS1ibHVlKVwiIGRhdGEtcmV2ZWFsPVwidHJ1ZVwiPiIsInRhcmdldCI6WyJkaXZbZGF0YS1tYXJxdWU9XCJibXdcIl0iXX1dLCJpbXBhY3QiOiJzZXJpb3VzIiwibWVzc2FnZSI6IkVsZW1lbnQgaGFzIGluc3VmZmljaWVudCBjb2xvciBjb250cmFzdCBvZiA0LjQ3IChmb3JlZ3JvdW5kIGNvbG9yOiAjZGZlNWZmLCBiYWNrZ3JvdW5kIGNvbG9yOiAjMmE1MmZmLCBmb250IHNpemU6IDcuOXB0ICgxMC41cHgpLCBmb250IHdlaWdodDogYm9sZCkuIEV4cGVjdGVkIGNvbnRyYXN0IHJhdGlvIG9mIDQuNToxIn1dLCJhbGwiOltdLCJub25lIjpbXSwiaW1wYWN0Ijoic2VyaW91cyIsImh0bWwiOiI8ZGl2IGNsYXNzPVwiZnJtXCI+RnJvbTxiPjxiZGkgZGlyPVwibHRyXCI+RUdQIDIsMjAwLDAwMDwvYmRpPjwvYj48L2Rpdj4iLCJ0YXJnZXQiOlsiZGl2W2RhdGEtbWFycXVlPVwiYm13XCJdID4gLmZ0ID4gLmZybSJdLCJmYWlsdXJlU3VtbWFyeSI6IkZpeCBhbnkgb2YgdGhlIGZvbGxvd2luZzpcbiAgRWxlbWVudCBoYXMgaW5zdWZmaWNpZW50IGNvbG9yIGNvbnRyYXN0IG9mIDQuNDcgKGZvcmVncm91bmQgY29sb3I6ICNkZmU1ZmYsIGJhY2tncm91bmQgY29sb3I6ICMyYTUyZmYsIGZvbnQgc2l6ZTogNy45cHQgKDEwLjVweCksIGZvbnQgd2VpZ2h0OiBib2xkKS4gRXhwZWN0ZWQgY29udHJhc3QgcmF0aW8gb2YgNC41OjEifSx7ImFueSI6W3siaWQiOiJjb2xvci1jb250cmFzdCIsImRhdGEiOnsiZmdDb2xvciI6IiNkZGViZTYiLCJiZ0NvbG9yIjoiIzFiN2E1NSIsImNvbnRyYXN0UmF0aW8iOjQuMzEsImZvbnRTaXplIjoiNy45cHQgKDEwLjVweCkiLCJmb250V2VpZ2h0IjoiYm9sZCIsIm1lc3NhZ2VLZXkiOm51bGwsImV4cGVjdGVkQ29udHJhc3RSYXRpbyI6IjQuNToxIn0sInJlbGF0ZWROb2RlcyI6W3siaHRtbCI6IjxkaXYgY2xhc3M9XCJjZWxsXCIgZGF0YS1tYXJxdWU9XCJyb2xscy1yb3ljZVwiIHN0eWxlPVwiYmFja2dyb3VuZDp2YXIoLS1ncmVlbilcIiBkYXRhLXJldmVhbD1cInRydWVcIj4iLCJ0YXJnZXQiOlsiZGl2W2RhdGEtbWFycXVlPVwicm9sbHMtcm95Y2VcIl0iXX1dLCJpbXBhY3QiOiJzZXJpb3VzIiwibWVzc2FnZSI6IkVsZW1lbnQgaGFzIGluc3VmZmljaWVudCBjb2xvciBjb250cmFzdCBvZiA0LjMxIChmb3JlZ3JvdW5kIGNvbG9yOiAjZGRlYmU2LCBiYWNrZ3JvdW5kIGNvbG9yOiAjMWI3YTU1LCBmb250IHNpemU6IDcuOXB0ICgxMC41cHgpLCBmb250IHdlaWdodDogYm9sZCkuIEV4cGVjdGVkIGNvbnRyYXN0IHJhdGlvIG9mIDQuNToxIn1dLCJhbGwiOltdLCJub25lIjpbXSwiaW1wYWN0Ijoic2VyaW91cyIsImh0bWwiOiI8ZGl2IGNsYXNzPVwiZnJtXCI+RnJvbTxiPjxiZGkgZGlyPVwibHRyXCI+RUdQIDMzLDAwMCwwMDA8L2JkaT48L2I+PC9kaXY+IiwidGFyZ2V0IjpbImRpdltkYXRhLW1hcnF1ZT1cInJvbGxzLXJveWNlXCJdID4gLmZ0ID4gLmZybSJdLCJmYWlsdXJlU3VtbWFyeSI6IkZpeCBhbnkgb2YgdGhlIGZvbGxvd2luZzpcbiAgRWxlbWVudCBoYXMgaW5zdWZmaWNpZW50IGNvbG9yIGNvbnRyYXN0IG9mIDQuMzEgKGZvcmVncm91bmQgY29sb3I6ICNkZGViZTYsIGJhY2tncm91bmQgY29sb3I6ICMxYjdhNTUsIGZvbnQgc2l6ZTogNy45cHQgKDEwLjVweCksIGZvbnQgd2VpZ2h0OiBib2xkKS4gRXhwZWN0ZWQgY29udHJhc3QgcmF0aW8gb2YgNC41OjEifV19XQ=="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-narrow-screenshot-and-accessibility-home-en-320\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-narrow-screenshot-and-accessibility-home-en-320\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-narrow-screenshot-and-accessibility-home-en-320\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                    "column": 109,
+                    "line": 139
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-4c697578b3d96eae29a3",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "narrow screenshot and accessibility configurator-ar-320",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9211,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:53.018Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-f9f4526f69d60fdaa77e",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "narrow screenshot and accessibility comparison-en-320",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5925,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:56.282Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe",
+                      "contentType": "application/json",
+                      "body": "W10="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-5b86ca63a5923002a2a6",
+          "file": "remediation.spec.ts",
+          "line": 130,
+          "column": 3
+        },
+        {
+          "title": "light theme has no axe violations on the English and Arabic homepage",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 12062,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"mini\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"mini\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts:152:114",
+                    "location": {
+                      "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                      "column": 114,
+                      "line": 152
+                    },
+                    "snippet": " \u001b[90m 150 |\u001b[39m     \u001b[36mconst\u001b[39m results \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mAxeBuilder\u001b[39m({ page })\u001b[33m.\u001b[39mwithTags([\u001b[32m\"wcag2a\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"wcag2aa\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"wcag21aa\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"wcag22aa\"\u001b[39m])\u001b[33m.\u001b[39manalyze()\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m     \u001b[36mawait\u001b[39m testInfo\u001b[33m.\u001b[39mattach(\u001b[32m`axe-${locale}-light`\u001b[39m\u001b[33m,\u001b[39m { body\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(results\u001b[33m.\u001b[39mviolations)\u001b[33m,\u001b[39m contentType\u001b[33m:\u001b[39m \u001b[32m\"application/json\"\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(results\u001b[33m.\u001b[39mviolations\u001b[33m.\u001b[39mmap(({ id\u001b[33m,\u001b[39m nodes }) \u001b[33m=>\u001b[39m ({ id\u001b[33m,\u001b[39m targets\u001b[33m:\u001b[39m nodes\u001b[33m.\u001b[39mmap(({ target }) \u001b[33m=>\u001b[39m target) })))\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m   }\n \u001b[90m 154 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                        "column": 114,
+                        "line": 152
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"mini\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  150 |     const results = await new AxeBuilder({ page }).withTags([\"wcag2a\", \"wcag2aa\", \"wcag21aa\", \"wcag22aa\"]).analyze();\n  151 |     await testInfo.attach(`axe-${locale}-light`, { body: JSON.stringify(results.violations), contentType: \"application/json\" });\n> 152 |     expect.soft(results.violations.map(({ id, nodes }) => ({ id, targets: nodes.map(({ target }) => target) }))).toEqual([]);\n      |                                                                                                                  ^\n  153 |   }\n  154 | });\n  155 |\n    at C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts:152:114"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                        "column": 114,
+                        "line": 152
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 10\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"id\": \"color-contrast\",\u001b[39m\n\u001b[31m+     \"targets\": Array [\u001b[39m\n\u001b[31m+       Array [\u001b[39m\n\u001b[31m+         \"div[data-marque=\\\"mini\\\"] > .ft > .frm\",\u001b[39m\n\u001b[31m+       ],\u001b[39m\n\u001b[31m+     ],\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  150 |     const results = await new AxeBuilder({ page }).withTags([\"wcag2a\", \"wcag2aa\", \"wcag21aa\", \"wcag22aa\"]).analyze();\n  151 |     await testInfo.attach(`axe-${locale}-light`, { body: JSON.stringify(results.violations), contentType: \"application/json\" });\n> 152 |     expect.soft(results.violations.map(({ id, nodes }) => ({ id, targets: nodes.map(({ target }) => target) }))).toEqual([]);\n      |                                                                                                                  ^\n  153 |   }\n  154 | });\n  155 |\n    at C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts:152:114"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:07:58.071Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "axe-en-light",
+                      "contentType": "application/json",
+                      "body": "W3siaWQiOiJjb2xvci1jb250cmFzdCIsImltcGFjdCI6InNlcmlvdXMiLCJ0YWdzIjpbImNhdC5jb2xvciIsIndjYWcyYWEiLCJ3Y2FnMTQzIiwiVFR2NSIsIlRUMTMuYyIsIkVOLTMwMS01NDkiLCJFTi05LjEuNC4zIiwiQUNUIiwiUkdBQXY0IiwiUkdBQS0zLjIuMSJdLCJkZXNjcmlwdGlvbiI6IkVuc3VyZSB0aGUgY29udHJhc3QgYmV0d2VlbiBmb3JlZ3JvdW5kIGFuZCBiYWNrZ3JvdW5kIGNvbG9ycyBtZWV0cyBXQ0FHIDIgQUEgbWluaW11bSBjb250cmFzdCByYXRpbyB0aHJlc2hvbGRzIiwiaGVscCI6IkVsZW1lbnRzIG11c3QgbWVldCBtaW5pbXVtIGNvbG9yIGNvbnRyYXN0IHJhdGlvIHRocmVzaG9sZHMiLCJoZWxwVXJsIjoiaHR0cHM6Ly9kZXF1ZXVuaXZlcnNpdHkuY29tL3J1bGVzL2F4ZS80LjE0L2NvbG9yLWNvbnRyYXN0P2FwcGxpY2F0aW9uPXBsYXl3cmlnaHQiLCJub2RlcyI6W3siYW55IjpbeyJpZCI6ImNvbG9yLWNvbnRyYXN0IiwiZGF0YSI6eyJmZ0NvbG9yIjoiIzMwMTMwZSIsImJnQ29sb3IiOiIjZjUzMzFmIiwiY29udHJhc3RSYXRpbyI6NC4zOCwiZm9udFNpemUiOiI3LjlwdCAoMTAuNXB4KSIsImZvbnRXZWlnaHQiOiJib2xkIiwibWVzc2FnZUtleSI6bnVsbCwiZXhwZWN0ZWRDb250cmFzdFJhdGlvIjoiNC41OjEifSwicmVsYXRlZE5vZGVzIjpbeyJodG1sIjoiPGRpdiBjbGFzcz1cImNlbGxcIiBkYXRhLW1hcnF1ZT1cIm1pbmlcIiBzdHlsZT1cImJhY2tncm91bmQ6dmFyKC0tcmVkKVwiIGRhdGEtcmV2ZWFsPVwidHJ1ZVwiPiIsInRhcmdldCI6WyJkaXZbZGF0YS1tYXJxdWU9XCJtaW5pXCJdIl19XSwiaW1wYWN0Ijoic2VyaW91cyIsIm1lc3NhZ2UiOiJFbGVtZW50IGhhcyBpbnN1ZmZpY2llbnQgY29sb3IgY29udHJhc3Qgb2YgNC4zOCAoZm9yZWdyb3VuZCBjb2xvcjogIzMwMTMwZSwgYmFja2dyb3VuZCBjb2xvcjogI2Y1MzMxZiwgZm9udCBzaXplOiA3LjlwdCAoMTAuNXB4KSwgZm9udCB3ZWlnaHQ6IGJvbGQpLiBFeHBlY3RlZCBjb250cmFzdCByYXRpbyBvZiA0LjU6MSJ9XSwiYWxsIjpbXSwibm9uZSI6W10sImltcGFjdCI6InNlcmlvdXMiLCJodG1sIjoiPGRpdiBjbGFzcz1cImZybVwiPkZyb208Yj48YmRpIGRpcj1cImx0clwiPkVHUCAxLDcwMCwwMDA8L2JkaT48L2I+PC9kaXY+IiwidGFyZ2V0IjpbImRpdltkYXRhLW1hcnF1ZT1cIm1pbmlcIl0gPiAuZnQgPiAuZnJtIl0sImZhaWx1cmVTdW1tYXJ5IjoiRml4IGFueSBvZiB0aGUgZm9sbG93aW5nOlxuICBFbGVtZW50IGhhcyBpbnN1ZmZpY2llbnQgY29sb3IgY29udHJhc3Qgb2YgNC4zOCAoZm9yZWdyb3VuZCBjb2xvcjogIzMwMTMwZSwgYmFja2dyb3VuZCBjb2xvcjogI2Y1MzMxZiwgZm9udCBzaXplOiA3LjlwdCAoMTAuNXB4KSwgZm9udCB3ZWlnaHQ6IGJvbGQpLiBFeHBlY3RlZCBjb250cmFzdCByYXRpbyBvZiA0LjU6MSJ9XX1d"
+                    },
+                    {
+                      "name": "axe-ar-light",
+                      "contentType": "application/json",
+                      "body": "W3siaWQiOiJjb2xvci1jb250cmFzdCIsImltcGFjdCI6InNlcmlvdXMiLCJ0YWdzIjpbImNhdC5jb2xvciIsIndjYWcyYWEiLCJ3Y2FnMTQzIiwiVFR2NSIsIlRUMTMuYyIsIkVOLTMwMS01NDkiLCJFTi05LjEuNC4zIiwiQUNUIiwiUkdBQXY0IiwiUkdBQS0zLjIuMSJdLCJkZXNjcmlwdGlvbiI6IkVuc3VyZSB0aGUgY29udHJhc3QgYmV0d2VlbiBmb3JlZ3JvdW5kIGFuZCBiYWNrZ3JvdW5kIGNvbG9ycyBtZWV0cyBXQ0FHIDIgQUEgbWluaW11bSBjb250cmFzdCByYXRpbyB0aHJlc2hvbGRzIiwiaGVscCI6IkVsZW1lbnRzIG11c3QgbWVldCBtaW5pbXVtIGNvbG9yIGNvbnRyYXN0IHJhdGlvIHRocmVzaG9sZHMiLCJoZWxwVXJsIjoiaHR0cHM6Ly9kZXF1ZXVuaXZlcnNpdHkuY29tL3J1bGVzL2F4ZS80LjE0L2NvbG9yLWNvbnRyYXN0P2FwcGxpY2F0aW9uPXBsYXl3cmlnaHQiLCJub2RlcyI6W3siYW55IjpbeyJpZCI6ImNvbG9yLWNvbnRyYXN0IiwiZGF0YSI6eyJmZ0NvbG9yIjoiIzMwMTMwZSIsImJnQ29sb3IiOiIjZjUzMzFmIiwiY29udHJhc3RSYXRpbyI6NC4zOCwiZm9udFNpemUiOiI3LjlwdCAoMTAuNXB4KSIsImZvbnRXZWlnaHQiOiJib2xkIiwibWVzc2FnZUtleSI6bnVsbCwiZXhwZWN0ZWRDb250cmFzdFJhdGlvIjoiNC41OjEifSwicmVsYXRlZE5vZGVzIjpbeyJodG1sIjoiPGRpdiBjbGFzcz1cImNlbGxcIiBkYXRhLW1hcnF1ZT1cIm1pbmlcIiBzdHlsZT1cImJhY2tncm91bmQ6dmFyKC0tcmVkKVwiIGRhdGEtcmV2ZWFsPVwidHJ1ZVwiPiIsInRhcmdldCI6WyJkaXZbZGF0YS1tYXJxdWU9XCJtaW5pXCJdIl19XSwiaW1wYWN0Ijoic2VyaW91cyIsIm1lc3NhZ2UiOiJFbGVtZW50IGhhcyBpbnN1ZmZpY2llbnQgY29sb3IgY29udHJhc3Qgb2YgNC4zOCAoZm9yZWdyb3VuZCBjb2xvcjogIzMwMTMwZSwgYmFja2dyb3VuZCBjb2xvcjogI2Y1MzMxZiwgZm9udCBzaXplOiA3LjlwdCAoMTAuNXB4KSwgZm9udCB3ZWlnaHQ6IGJvbGQpLiBFeHBlY3RlZCBjb250cmFzdCByYXRpbyBvZiA0LjU6MSJ9XSwiYWxsIjpbXSwibm9uZSI6W10sImltcGFjdCI6InNlcmlvdXMiLCJodG1sIjoiPGRpdiBjbGFzcz1cImZybVwiPtmF2YY8Yj48YmRpIGRpcj1cImx0clwiPuKAjzEsNzAwLDAwMCDYrC7ZhS7igI88L2JkaT48L2I+PC9kaXY+IiwidGFyZ2V0IjpbImRpdltkYXRhLW1hcnF1ZT1cIm1pbmlcIl0gPiAuZnQgPiAuZnJtIl0sImZhaWx1cmVTdW1tYXJ5IjoiRml4IGFueSBvZiB0aGUgZm9sbG93aW5nOlxuICBFbGVtZW50IGhhcyBpbnN1ZmZpY2llbnQgY29sb3IgY29udHJhc3Qgb2YgNC4zOCAoZm9yZWdyb3VuZCBjb2xvcjogIzMwMTMwZSwgYmFja2dyb3VuZCBjb2xvcjogI2Y1MzMxZiwgZm9udCBzaXplOiA3LjlwdCAoMTAuNXB4KSwgZm9udCB3ZWlnaHQ6IGJvbGQpLiBFeHBlY3RlZCBjb250cmFzdCByYXRpbyBvZiA0LjU6MSJ9XX1d"
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-light-theme-ha-adb81-English-and-Arabic-homepage\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-light-theme-ha-adb81-English-and-Arabic-homepage\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\remediation-light-theme-ha-adb81-English-and-Arabic-homepage\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\tests\\remediation.spec.ts",
+                    "column": 114,
+                    "line": 152
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0d05ebcea0ae69581659-9079a869220e3cb70ca0",
+          "file": "remediation.spec.ts",
+          "line": 143,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "responsive.spec.ts",
+      "file": "responsive.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "responsive /en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4784,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:02.379Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en\\attachments\\layout-85ca9321548d9351df68c532ee1a9f299e339989.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-10e24009d67ad969df86",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4785,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:02.376Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-account\\attachments\\layout-d8a445ac149fde3373a8faaa8b12c90293003727.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-b785b41f9d6549738818",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/brands",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4416,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:07.204Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-brands\\attachments\\layout-03a15bc304acdb8cc454f61decc10da0bb7ff5f5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-33541dd1c99f6de4496c",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5174,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:07.207Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars\\attachments\\layout-67409fbd26616203fe2cd4dc3c8f7923ef525e2d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-85136111561d8ab6c5d4",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5535,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:11.676Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cart\\attachments\\layout-7a374c0eeb39103861463bbbad069eb1f2a1cd0d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-7644a3ace251773ed398",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/checkout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6315,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:12.462Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-checkout\\attachments\\layout-5154fd30d54d87cb60cef176ef56428049fac8a9.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-3529e801f7d974d2d301",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/compare",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3388,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:17.263Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-compare\\attachments\\layout-1ffd26f3f4998f547387ede62d91a2fd82c8b7a8.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6fb6914a49ec0a2951f7",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/dealers",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4955,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:18.835Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-dealers\\attachments\\layout-c49a820e168430dd3d36eb20f297608203015d7d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-7e40eac6b1ad232639ad",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/finance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:23.671Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-finance\\attachments\\layout-a882ea89bf3b8c52d9c21d01315a6afbab1f37ac.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-29f506d93aa870aafbef",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/legal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3858,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:20.705Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-legal\\attachments\\layout-53f4ce5b22594f48c3f0b312079d0f801bad05ca.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-ddf6bc1d84e44f50dd09",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/newsletter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6567,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:27.565Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-newsletter\\attachments\\layout-c7ce9cd53b981a6b6648158e250816e53d504240.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-b97f218b7e528fab4026",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/test-drive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4534,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:23.858Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-test-drive\\attachments\\layout-02422dc1ec5f28197d6d1c6942028ab0ff5053eb.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-659c9e65a76c2b79f0f8",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/wishlist",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4384,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:24.632Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-wishlist\\attachments\\layout-9517ada320a53f5ad1e9619fe4a069e3658ce823.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-c9d8ddd6441d822811b4",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/brands/bmw",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7691,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:28.541Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-brands-bmw\\attachments\\layout-087a1576cf4d63d73dc07ebec995179c68b152a6.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-cb16b03a5d41ce4c7efd",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/brands/mini",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5737,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:29.089Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-brands-mini\\attachments\\layout-0e29dc5569600f6d5f43010a2aa75e268f380547.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-32f80b2f02949bb2e972",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/brands/rolls-royce",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 6931,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:32.106Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-brands-rolls-royce\\attachments\\layout-9ccb73cd080d6a25b0b9f38be000a5e3dfa15a3b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-04dc790c53189cc09ec6",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/bmw/3-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7487,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:34.911Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-bmw-3-series\\attachments\\layout-a1b050824e21fdbc8b247809b8cda0d90d6d68fd.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-424d9eae1ad31c45b04e",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/bmw/3-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6042,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:36.408Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-bmw-3-series\\attachments\\layout-8c79237e8d4319195b02c9c7e3ee6c0937e91e2a.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-563818ac2f04ba8f1976",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/bmw/5-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:38.757Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-bmw-5-series\\attachments\\layout-f9fe7440b5093a8f2307e3e82d6973798d5c29ed.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-7973fb0093e697037f0c",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/bmw/5-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5176,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:39.112Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-bmw-5-series\\attachments\\layout-e019900fd4e9c7a8fa84549d84a9eea51b3b6866.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-c15dfbd36c54682428ba",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/bmw/x5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6470,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:42.473Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-bmw-x5\\attachments\\layout-57dcc2847656231421bd0c7d3183efebb399ef15.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-76b3cae6e2d19d8326d0",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/bmw/x5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:42.576Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-bmw-x5\\attachments\\layout-a3dac5c02c3fb03d58a6d6c0c7c80d0886e741c4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-87ee10afe1b65fad5d2a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/bmw/i4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5326,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:43.912Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-bmw-i4\\attachments\\layout-1825cdec7495dd00a1fd22460c6de7c3032135b4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-73f67d6abd78a0df1492",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/bmw/i4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4662,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:44.390Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-bmw-i4\\attachments\\layout-bb58fc78409f7c8ae3910451c7670941a288c0cf.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-65b9e5a1ff0d53c598f6",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/bmw/m3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6040,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:48.528Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-bmw-m3\\attachments\\layout-d357eb5afa49c021773e3eca68ade888c2e4cb59.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-8221971a201f9ad016c8",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/bmw/m3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:49.132Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-bmw-m3\\attachments\\layout-6980456710cf3a68aa31753cf81a357180eb0065.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-e6d1686a50ae33224612",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/mini/cooper-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6126,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:49.252Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-mini-cooper-3-door\\attachments\\layout-6c7f1a6453703f86643fa85a46e16148914b22e1.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-fe4706d0a81d110335f6",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/mini/cooper-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6020,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:49.308Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-mini-cooper-3-door\\attachments\\layout-f8b682ee1709a4d93378256e062b26bf25cb4fab.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-e162fb2c2f9babd17954",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/mini/john-cooper-works-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6372,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:54.644Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-mini-john-cooper-works-3-door\\attachments\\layout-ef7a038684f7c42f9e20c79dcb10a1d004eea184.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-44b19b8ca709b0b040bf",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/mini/john-cooper-works-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4955,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:54.954Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-c-f1550-ni-john-cooper-works-3-door\\attachments\\layout-f2016d6f86170853f4d6aab1a4e8e8e63b92a3ce.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-7127e813c75d2c6fd88f",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/mini/cooper-convertible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5237,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:55.392Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-mini-cooper-convertible\\attachments\\layout-6eb0c0ef827b2bbdb9d98483013baadbdd1997de.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-f59b15f4b558e796d935",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/mini/cooper-convertible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5358,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:55.522Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-mini-cooper-convertible\\attachments\\layout-f0a971d6625850dac42bd6c823ce5d39d196a195.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6290b2411d3bd3287366",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/mini/aceman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4522,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:08:59.985Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-mini-aceman\\attachments\\layout-3a854846f4b1a85f7baa9356d320c0a4b9034571.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6ad2e10a835774c7ea99",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/mini/aceman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4800,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:00.681Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-mini-aceman\\attachments\\layout-7ffae658ce34c8dbd77133dd18f821b6dee7957c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-651d9047968f7dbb4bab",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/mini/countryman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6719,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:01.111Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-mini-countryman\\attachments\\layout-9b4beb4623db88384de21ab14a766b5a78100f46.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-245498897f1826684a5d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/mini/countryman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6034,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:01.128Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-mini-countryman\\attachments\\layout-41c11bced95276d0d281e92ecdf69a32444f57b1.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-f4a7af6ec48946a30e36",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/rolls-royce/phantom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5248,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:04.568Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-rolls-royce-phantom\\attachments\\layout-d1e0f682775ae55cd0114f425b537aa823df9c72.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-4a426a6b9d0575176337",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/rolls-royce/phantom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4379,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:05.550Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-rolls-royce-phantom\\attachments\\layout-71bc6e89d590c123c26dbed9c907d3edf28a06fd.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-bef09094e74b454abe0a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/rolls-royce/cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:07.256Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-rolls-royce-cullinan\\attachments\\layout-61d68f7e047a4e53024370aadeed1118d8d7b097.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-7c1d479932a7631448fc",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/rolls-royce/cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:07.906Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-rolls-royce-cullinan\\attachments\\layout-37717549ff3bbdee7f2fbed295f157c362835c8e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-03c8daaa042dd9f4dfc0",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/rolls-royce/spectre",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4378,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:09.937Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-rolls-royce-spectre\\attachments\\layout-42cab609f6d1f4dfba1a8f4a423812df8443ba0c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-2e3b9d9913d6e91f7da4",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/rolls-royce/spectre",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4920,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:09.998Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-rolls-royce-spectre\\attachments\\layout-3d9199957f424f276da7f5267a6a031e4182622d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-562bb4db1b1374c61974",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/rolls-royce/ghost",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5202,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:12.793Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-cars-rolls-royce-ghost\\attachments\\layout-abb5ad1087a7c7c5b50d5c50701563f2165509de.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-3ff164f28257174cf372",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/rolls-royce/ghost",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4160,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:13.059Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-configure-rolls-royce-ghost\\attachments\\layout-66cda2e2e40a79e00d805e77cd85c78550d167a0.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-170206cb53aca6cae6f3",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/cars/rolls-royce/black-badge-cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4380,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:14.500Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-c-b9565--royce-black-badge-cullinan\\attachments\\layout-873f493ba1a9fb12b93286c09e2e7ea2f740371c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-53b66124fdce43a67c3c",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/configure/rolls-royce/black-badge-cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3565,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:15.011Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-c-117c1--royce-black-badge-cullinan\\attachments\\layout-fa8dc912c63314fedd98a7f4becbc44f81235650.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-9cc19408d0df445550b7",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /en/missing-showroom-page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3012,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:17.322Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-en-missing-showroom-page\\attachments\\layout-5e231be1c99a9d73d30ba6bbcd009d081008e763.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-28868e8258b7486435c0",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:18.091Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar\\attachments\\layout-3ffae6fa131e3ef35e20fd9a02ec7f956f2af8e3.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-35b8e7abab174057a94a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3937,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:18.631Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-account\\attachments\\layout-5c325412d6873c0da6d23fd3434593bd44b6ca20.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6f3e4a245dbd86c5bf8d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/brands",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:18.937Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-brands\\attachments\\layout-49b1c622f03765a1913bbb4888972d391a59d939.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-5520973eb3d02cab6061",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7043,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:20.383Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars\\attachments\\layout-2f9fe7aac604501b5b54a58813eaa22227ae2edd.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6780fba82d95feb96a9b",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cart",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3904,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:22.623Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cart\\attachments\\layout-e71fdbb9b53b4fa7d6e5f49f57ac1358fbf1bf10.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-d8261a96d34ec0d06579",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/checkout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4768,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:23.898Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-checkout\\attachments\\layout-31f1cfbc57dc7f2c1d0aceb6487701c48403c306.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-5aa89446d379d5a0303d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/compare",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4255,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:24.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-compare\\attachments\\layout-47ea359aaf75e1607ad3d56cfaf7b8cf8e65b349.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-69079943143edc0a2695",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/dealers",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5291,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:26.584Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-dealers\\attachments\\layout-b8844e46aa1ba3abd74cf428285e46f3c5cf0266.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-c50dc189f95cbea27025",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/finance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6415,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:27.477Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-finance\\attachments\\layout-b7e42c05a4b32bef0670704e60737be4b9490d1f.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-bbba6b3b3ab4e39893d8",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/legal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5246,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:28.774Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-legal\\attachments\\layout-783c9ba9f5edcd0d0a8faa416bbd26d7d11f7c7c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-e1a5766b840843bd903d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/newsletter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5002,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:28.791Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-newsletter\\attachments\\layout-eb580d939b1b8357ee84c2e57fcaa12213697b54.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-cee2e91413eadb1601af",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/test-drive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5030,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:31.942Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-test-drive\\attachments\\layout-9bdfd299090b268ed70409ababdea11f5a25ae6c.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-8ce8b0daa85f907d2703",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/wishlist",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3650,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:33.855Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-wishlist\\attachments\\layout-63538ad88cc8f6ceba5367b562479ffe1c7ce7b4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-03bc4cbeac4f41dc2231",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/brands/bmw",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5284,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:33.981Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-brands-bmw\\attachments\\layout-7bc19f0c512bcfd9cccca9fdce914290a68545b7.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-bbc5c3888c4a5329c021",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/brands/mini",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:34.176Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-brands-mini\\attachments\\layout-9e6ff429d6c8c2acc2d0a5c65fbf17d6a93f718d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-4348ca7edbbc81a10a6b",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/brands/rolls-royce",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5183,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:37.082Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-brands-rolls-royce\\attachments\\layout-065af666239b3c3adef56387c782bd3f7604c2d0.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-1fb5b82521c2e1f19cb9",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/bmw/3-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5065,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:37.574Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-bmw-3-series\\attachments\\layout-1511d4369c0d72bf77cf7c5857e83ed4f317ccae.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-65a2937adc9ce55a434a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/bmw/3-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5438,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:39.413Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-bmw-3-series\\attachments\\layout-36df11d53b0d9b6b34b8e0687e4c56cc1f9cc8d3.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-820df966d7135615a95d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/bmw/5-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5473,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:40.784Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-bmw-5-series\\attachments\\layout-1a57f3a7849ecd087fafc2bf0eb63a58d8e446d6.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-83b8aca8454e663a9f18",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/bmw/5-series",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4292,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:42.341Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-bmw-5-series\\attachments\\layout-fbcb8ba42b27819030e6787b400e7c45b75752d0.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-14a9b5e205e8fd240be7",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/bmw/x5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:42.704Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-bmw-x5\\attachments\\layout-62599470fd5bc43802e9e46d30a3bd74a10be457.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-a04887fb9af29ccfa0d9",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/bmw/x5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4990,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:44.958Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-bmw-x5\\attachments\\layout-e31f19c585f14d7870a8926ad3d4c1313532f627.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-1d0b23bdf824c949c884",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/bmw/i4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5270,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:46.383Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-bmw-i4\\attachments\\layout-723babecee72d957170fc817714c2788c77faaa6.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-195937a390677e35beb5",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/bmw/i4",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4128,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:46.699Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-bmw-i4\\attachments\\layout-485158fee7927f0f93e2fbbe41c776d67d95143d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-472b14ff7071458419cf",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/bmw/m3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4774,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:47.016Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-bmw-m3\\attachments\\layout-bfe3e3a1481efbbb72f665cf42040901e16279c6.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-2c0ed46522cea998cc36",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/bmw/m3",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:50.171Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-bmw-m3\\attachments\\layout-ed681cf7444a9a4be39d39650c4176ae46a95b6b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-29d97130a29b3a9489c6",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/mini/cooper-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5702,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:50.899Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-mini-cooper-3-door\\attachments\\layout-98317cbda98ece0d3615e3fad3169c2a0bfa4478.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-8e780ae70dee0c86e77c",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/mini/cooper-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4872,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:51.715Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-mini-cooper-3-door\\attachments\\layout-f5ff14f444aceab1c4390591079c31ef45239c23.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-1e14c56992399fd84790",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/mini/john-cooper-works-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4705,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:51.877Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-mini-john-cooper-works-3-door\\attachments\\layout-7ce79c693f316eee925a92c1f8c2806b6263393d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-da863523ab7c6acfb633",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/mini/john-cooper-works-3-door",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5123,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:55.609Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-c-458f7-ni-john-cooper-works-3-door\\attachments\\layout-f48cb98b531f207e9af165b48f962511f9341d15.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-daec56cc976805410f4b",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/mini/cooper-convertible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:56.638Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-mini-cooper-convertible\\attachments\\layout-053d37185033a9f9a417244d04c84b79638a9727.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-9785dfec91c1d3020ae1",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/mini/cooper-convertible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:56.658Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-mini-cooper-convertible\\attachments\\layout-1a02564c0058d5ed00c6ad9352603376b8e87ecb.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-47621e077647d7ffa750",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/mini/aceman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4291,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:09:56.990Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-mini-aceman\\attachments\\layout-93cf15639d0d1618f0d80ab5c7601b9bfa7472d4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-ad529933ba3fa992995a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/mini/aceman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6008,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:00.794Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-mini-aceman\\attachments\\layout-bace402d0eb9e25440f572a281943aa01d832171.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-0406b5337b5a6826dc0a",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/mini/countryman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5388,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:01.044Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-mini-countryman\\attachments\\layout-acde2f9415f0ca20237e5983d878ee5b7a0ca7e3.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-1e3fcf1bec3eb95ba21c",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/mini/countryman",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5178,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:01.374Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-mini-countryman\\attachments\\layout-03eaba4e37747c24b178f340071474a21b047770.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-afd71b7da1a2e7256c10",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/rolls-royce/phantom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5175,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:01.553Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-rolls-royce-phantom\\attachments\\layout-67b5b9153893c72a7210f3e82cc1d7924d0c15de.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-cfc3c7af87083185b6a2",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/rolls-royce/phantom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4569,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:06.504Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-rolls-royce-phantom\\attachments\\layout-033f431025c969c3172e7333d4730451f6c9a8f5.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-6d7290b86ad53966e216",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/rolls-royce/cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4848,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:06.630Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-rolls-royce-cullinan\\attachments\\layout-2fcf6ecfa252606c4d048508a1cc4f158a48b086.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-8529c440789d211b9ebd",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/rolls-royce/cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7005,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:06.878Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-rolls-royce-cullinan\\attachments\\layout-b32bb54b3e168a6b3e16ebd71c0fd6ecd7b998ed.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-17c0494bc32f8a1d3ee1",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/rolls-royce/spectre",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5914,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:06.910Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-rolls-royce-spectre\\attachments\\layout-33807a120ee8962e7c3fb426de599b366a1b280b.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-42b48121562eb8ac5a3d",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/rolls-royce/spectre",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6263,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:11.170Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-rolls-royce-spectre\\attachments\\layout-fe6b2c924620a3f74843d9633a29f110c5b7ce01.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-c2f8273795eaa05aebb7",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/rolls-royce/ghost",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5765,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:11.565Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-cars-rolls-royce-ghost\\attachments\\layout-0ca64bddeec4d599010f21ed60e6456657d64b5e.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-d387fa3e9fca789f2773",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/rolls-royce/ghost",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7261,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:12.967Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-configure-rolls-royce-ghost\\attachments\\layout-c0be5eb6f583b37fc8054929877eec10abc2d3f4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-1da0191c4cdb4f45a736",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/cars/rolls-royce/black-badge-cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5577,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:14.080Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-c-ed31a--royce-black-badge-cullinan\\attachments\\layout-d73142f9aa3ec389a99914d165bf4e81e97c3795.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-b6e3992f55366c97e842",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/configure/rolls-royce/black-badge-cullinan",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4978,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:17.408Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-c-eb644--royce-black-badge-cullinan\\attachments\\layout-88eab27a5a08e5803d7fc8f3862a21993d59565d.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-e85b2f6e83fe9703f186",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "responsive /ar/missing-showroom-page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4043,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:17.495Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-responsive-ar-missing-showroom-page\\attachments\\layout-97403e78a739f25c4cf5f6c7343a92ec965e39c2.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-fe27e0fba0eddef918db",
+          "file": "responsive.spec.ts",
+          "line": 27,
+          "column": 5
+        },
+        {
+          "title": "populated en configurations, saved builds, grid, comparison and test drive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 24088,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:19.745Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "populated-layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-populated-en-co-7cd9f-d-comparison-and-test-drive\\attachments\\populated-layout-e1439869ccbdebe45fdf695abe1f01b8444c86a7.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-289dd97ec793ccce94e1",
+          "file": "responsive.spec.ts",
+          "line": 96,
+          "column": 3
+        },
+        {
+          "title": "populated ar configurations, saved builds, grid, comparison and test drive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24625,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:20.424Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "populated-layout",
+                      "contentType": "application/json",
+                      "path": "C:\\Users\\USER\\Downloads\\pharos-motors-source-2026-12-06-e91dba4\\pharos-motors\\test-results\\responsive-populated-ar-co-b1258-d-comparison-and-test-drive\\attachments\\populated-layout-660e6365363a47d6cadf83779142cbdd7fe738a4.json"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e0223b006feb3d306446-daa195ed093e1d1454aa",
+          "file": "responsive.spec.ts",
+          "line": 96,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "seo.spec.ts",
+      "file": "seo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "metadata is localized and the configurator canonical omits the selected trim",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 22097,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:21.709Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "265a6ee67c94b2ef6801-944dd30e66a8973c9513",
+          "file": "seo.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "crawl files include bilingual brand and configurator entries",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2927,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:22.574Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "265a6ee67c94b2ef6801-33e7d81184df6a3ee9be",
+          "file": "seo.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "missing pages return 404 and localized noindex metadata to HTML-only crawlers",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 624,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:25.648Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "265a6ee67c94b2ef6801-3a8529dcd3d985cd0849",
+          "file": "seo.spec.ts",
+          "line": 45,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "specs.spec.ts",
+      "file": "specs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Cooper technical data changes by trim and links to its market source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 21042,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:26.649Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f5253bbbb4263ad974ad-9ad4f5f4c65cef6e7587",
+          "file": "specs.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "market notes and manufacturer units are rendered for published figures",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 10342,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:43.988Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f5253bbbb4263ad974ad-5527b669841ba5669765",
+          "file": "specs.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "electric consumption shows the verified WLTP range and unit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 10021,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:44.001Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f5253bbbb4263ad974ad-c9ba96f199ba9d6741d0",
+          "file": "specs.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "brands derive the variant count from the catalogue",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7601,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-06T21:10:45.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f5253bbbb4263ad974ad-d52df23fc136f3727499",
+          "file": "specs.spec.ts",
+          "line": 66,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-06T21:07:19.106Z",
+    "duration": 223496.734,
+    "expected": 120,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,82 @@
+.buildActions {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.buildActions > div {
+  display: flex;
+  align-items: center;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  min-inline-size: 0;
+}
+
+.buildActions :global(.link) {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+.favorites {
+  padding: clamp(18px, 3vw, 30px);
+  border-block-end: 4px solid var(--ink);
+}
+
+.favorites h2 {
+  margin-block-end: 14px;
+  font-size: clamp(24px, 3vw, 38px);
+  letter-spacing: -.025em;
+}
+
+.favorites p {
+  color: var(--grey);
+  line-height: 1.5;
+}
+
+.favorites p a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.favorites ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr));
+  gap: 12px;
+  list-style: none;
+}
+
+.favorites li {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  border: 2px solid var(--ink);
+}
+
+.favorites li > button {
+  align-self: flex-end;
+  margin-block-start: auto;
+  border-block-end: 0;
+  border-inline-end: 0;
+}
+
+.image {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-block-end: 2px solid var(--ink);
+  background: var(--plate);
+}
+
+.model {
+  padding: 12px 12px 4px;
+  overflow-wrap: anywhere;
+}
+
+.model h3 {
+  font-size: 18px;
+}
+
+.model p {
+  margin-block-start: 4px;
+  font-size: 13px;
+}

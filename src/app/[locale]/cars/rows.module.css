@@ -1,0 +1,137 @@
+.row:global(.mrow) {
+  grid-template-columns: 74px minmax(0, 1fr) 150px 130px 210px 74px 64px;
+}
+
+.rowLink {
+  grid-column: 1 / -2;
+  display: grid;
+  grid-template-columns: subgrid;
+  min-inline-size: 0;
+}
+
+.rowLink:focus-visible {
+  outline-offset: -4px;
+}
+
+.rowLink > * {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.row :global(.tick) {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+}
+
+.card :global(.tick) {
+  display: grid;
+  place-items: center;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  border: 0;
+  border-block-start: 2px solid var(--ink);
+  border-inline-start: 2px solid var(--ink);
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.cardActions {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-start: auto;
+}
+
+.cardActions > button:first-child {
+  border-block-end: 0;
+  border-inline-end: 0;
+}
+
+.card :global(.tick .box) {
+  display: grid;
+  place-items: center;
+  inline-size: 22px;
+  block-size: 22px;
+  border: 2px solid currentColor;
+  font-style: normal;
+}
+
+.card :global(.tick[aria-pressed="true"]) {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.card :global(.tick:disabled) {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+:global(.mband) .marqueBand:global(.hd) {
+  color: #fff;
+}
+
+:global(.mband) .marqueBand:global(.hd)[data-marque="mini"] {
+  color: var(--on-accent);
+}
+
+.marqueBand > * {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.filterChips:global(.filters) {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.filterChips:global(.filters) button {
+  flex: 1 0 auto;
+  min-block-size: 44px;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  border-block-end: 2px solid var(--ink);
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.filterChips button:focus-visible {
+  outline-offset: -3px;
+}
+
+.toolbar :global(.fsearch button),
+.toolbar :global(.fsort select),
+.toolbar :global(.fview button),
+.toolbar :global(.freset) {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .row:global(.mrow) {
+    grid-template-columns: 50px minmax(0, 1fr) 100px 100px 140px 48px 48px;
+  }
+}
+
+@media (max-width: 900px) {
+  .row:global(.mrow) {
+    grid-template-columns: 34px minmax(0, 1fr) 96px 40px 44px;
+  }
+
+  .filterChips:global(.filters) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .row:global(.mrow) {
+    grid-template-columns: 26px minmax(0, 1fr) 96px 28px 44px;
+  }
+
+  .rowLink :global(.no) {
+    padding-inline-start: 9px;
+  }
+
+  .rowLink :global(.pr) {
+    white-space: normal;
+  }
+}

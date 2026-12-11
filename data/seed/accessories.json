@@ -1,0 +1,61 @@
+[
+  {
+    "id": "acc-floor-mats",
+    "name": {
+      "en": "All-weather floor mats",
+      "ar": "دعاسات أرضية لكل الأجواء"
+    },
+    "priceEgp": 18000,
+    "modelIds": [
+      "bmw-3-series",
+      "bmw-5-series",
+      "bmw-x5",
+      "bmw-i4",
+      "bmw-m3",
+      "mini-cooper-3-door",
+      "mini-jcw-3-door",
+      "mini-cooper-convertible",
+      "mini-aceman",
+      "mini-countryman",
+      "rr-phantom",
+      "rr-cullinan",
+      "rr-spectre",
+      "rr-ghost",
+      "rr-black-badge-cullinan"
+    ]
+  },
+  {
+    "id": "acc-charging-cable",
+    "name": {
+      "en": "Home charging cable",
+      "ar": "كابل شحن منزلي"
+    },
+    "priceEgp": 35000,
+    "modelIds": ["bmw-i4", "mini-aceman", "rr-spectre"]
+  },
+  {
+    "id": "acc-car-cover",
+    "name": {
+      "en": "Indoor car cover",
+      "ar": "غطاء سيارة للتخزين الداخلي"
+    },
+    "priceEgp": 22000,
+    "modelIds": [
+      "bmw-3-series",
+      "bmw-5-series",
+      "bmw-x5",
+      "bmw-i4",
+      "bmw-m3",
+      "mini-cooper-3-door",
+      "mini-jcw-3-door",
+      "mini-cooper-convertible",
+      "mini-aceman",
+      "mini-countryman",
+      "rr-phantom",
+      "rr-cullinan",
+      "rr-spectre",
+      "rr-ghost",
+      "rr-black-badge-cullinan"
+    ]
+  }
+]
